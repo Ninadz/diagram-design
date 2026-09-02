@@ -1,6 +1,6 @@
 # Third-party licenses
 
-The diagram-design skill itself is MIT-licensed (see [`LICENSE`](LICENSE)). It bundles content from the following third-party sources, redistributed under their respective licenses.
+The diagram-design skill itself is MIT-licensed (see [`LICENSE`](LICENSE)). This repository also redistributes content from the following third-party sources, under their respective licenses.
 
 ## Tabler Icons
 
@@ -37,6 +37,14 @@ The MIT license is reproduced in full at https://github.com/devicons/devicon/blo
 ## One-off sourced icons
 
 The `scripts/vendor/icons/url/` directory contains one-off sourced icons for SAS, from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SAS_logo_horiz.svg) (public domain), and Stata, from the [IcePanel Technology Icons collection](https://icon.icepanel.io/Technology/svg/Stata.svg) published via techicons.dev. Their provenance is recorded here; use of these product marks is covered by the Trademarks note below.
+
+## LLM Council skill
+
+- **License:** none stated upstream — see the note below.
+- **Upstream:** https://github.com/aiwithremy/claude-skills-llm-council (skill by [Ole Lehmann](https://x.com/itsolelehmann); methodology adapted from Andrej Karpathy's [LLM Council](https://github.com/karpathy/llm-council))
+- **Used in:** `skills/llm-council/SKILL.md`, a lightly edited port of the upstream `SKILL.md`, and the `/council` command in `commands/council.md`.
+
+**Note:** the upstream repository ships no `LICENSE` file, so the terms for redistributing this skill are not established. The repo's README invites readers to copy the file into their own Claude setup, and the port here keeps the author's credit intact, but that is not a license grant. If you plan to publish or otherwise redistribute this plugin, get explicit permission from the author first, or drop `skills/llm-council/` and `commands/council.md` from the release.
 
 ## Trademarks
 
