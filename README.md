@@ -294,6 +294,7 @@ Progressive disclosure. `SKILL.md` is a lean index — it tells the agent how to
 ```
 diagram-design/
 ├── commands/
+│   ├── council.md                   — Claude Code LLM Council command
 │   ├── export-diagram.md            — Claude Code export command
 │   ├── import-drawio.md             — Claude Code draw.io import command
 │   └── import-mermaid.md            — Claude Code Mermaid import command
@@ -301,44 +302,46 @@ diagram-design/
 │   ├── export-diagram.md            — Pi `/export-diagram` prompt template
 │   └── import-mermaid.md            — Pi Mermaid import prompt template
 ├── skills/
-│   └── diagram-design/
-│       ├── SKILL.md                 — philosophy, selection guide, checklist
-│       ├── references/              — loaded only when a type or primitive is chosen
-│       │   ├── style-guide.md       — single source of truth for colors + fonts
-│       │   ├── onboarding.md        — the URL-to-tokens flow
-│       │   ├── import-drawio.md     — draw.io redraw procedure
-│       │   ├── import-mermaid.md    — Mermaid redraw procedure
-│       │   ├── output-spec.md       — format × size × detail level
-│       │   ├── export.md            — SVG / PNG export + sizing
-│       │   ├── type-architecture.md
-│       │   ├── type-flowchart.md
-│       │   ├── type-sequence.md
-│       │   ├── type-state.md
-│       │   ├── type-er.md
-│       │   ├── type-timeline.md
-│       │   ├── type-swimlane.md
-│       │   ├── type-quadrant.md
-│       │   ├── type-nested.md
-│       │   ├── type-tree.md
-│       │   ├── type-org-chart.md
-│       │   ├── type-layers.md
-│       │   ├── type-venn.md
-│       │   ├── type-pyramid.md
-│       │   ├── primitive-annotation.md
-│       │   ├── primitive-sketchy.md
-│       │   └── primitive-terminal.md
-│       ├── scripts/
-│       │   ├── drawio_extract.py    — draw.io → structured IR
-│       │   └── mermaid_extract.py   — Mermaid → structured IR
-│       └── assets/
-│           ├── index.html           — live gallery, tabbed
-│           ├── template*.html       — scaffolds for new diagrams
-│           ├── example-<type>.html  — 3 variants × 27 types
-│           ├── example-loop-terminal.html
-│           ├── example-quadrant-consultant.html
-│           ├── example-import-drawio.html
-│           ├── example-import-mermaid.html
-│           └── example-sequence-oauth*.html
+│   ├── diagram-design/
+│   │   ├── SKILL.md                 — philosophy, selection guide, checklist
+│   │   ├── references/              — loaded only when a type or primitive is chosen
+│   │   │   ├── style-guide.md       — single source of truth for colors + fonts
+│   │   │   ├── onboarding.md        — the URL-to-tokens flow
+│   │   │   ├── import-drawio.md     — draw.io redraw procedure
+│   │   │   ├── import-mermaid.md    — Mermaid redraw procedure
+│   │   │   ├── output-spec.md       — format × size × detail level
+│   │   │   ├── export.md            — SVG / PNG export + sizing
+│   │   │   ├── type-architecture.md
+│   │   │   ├── type-flowchart.md
+│   │   │   ├── type-sequence.md
+│   │   │   ├── type-state.md
+│   │   │   ├── type-er.md
+│   │   │   ├── type-timeline.md
+│   │   │   ├── type-swimlane.md
+│   │   │   ├── type-quadrant.md
+│   │   │   ├── type-nested.md
+│   │   │   ├── type-tree.md
+│   │   │   ├── type-org-chart.md
+│   │   │   ├── type-layers.md
+│   │   │   ├── type-venn.md
+│   │   │   ├── type-pyramid.md
+│   │   │   ├── primitive-annotation.md
+│   │   │   ├── primitive-sketchy.md
+│   │   │   └── primitive-terminal.md
+│   │   ├── scripts/
+│   │   │   ├── drawio_extract.py    — draw.io → structured IR
+│   │   │   └── mermaid_extract.py   — Mermaid → structured IR
+│   │   └── assets/
+│   │       ├── index.html           — live gallery, tabbed
+│   │       ├── template*.html       — scaffolds for new diagrams
+│   │       ├── example-<type>.html  — 3 variants × 27 types
+│   │       ├── example-loop-terminal.html
+│   │       ├── example-quadrant-consultant.html
+│   │       ├── example-import-drawio.html
+│   │       ├── example-import-mermaid.html
+│   │       └── example-sequence-oauth*.html
+│   └── llm-council/
+│       └── SKILL.md                 — the five-advisor council (see below)
 ├── scripts/fixtures/
 │   ├── sample-flowchart.mmd
 │   ├── sample-readme-with-mermaid.md
@@ -380,6 +383,22 @@ At startup, the agent sees only the skill name and description. When a request m
 | Routine diagram-making (any of the 27 diagrams) | Only `SKILL.md` + that one type's reference |
 
 No matter how many types exist, the agent only reads the one you need. Add a new type tomorrow and nothing else changes.
+
+---
+
+## Also bundled: LLM Council
+
+This plugin ships a second, unrelated skill: [`skills/llm-council/`](skills/llm-council/SKILL.md). It has nothing to do with diagrams — it's here because it travels well with the same install.
+
+Say **"council this"** (or run `/council <question>`) and Claude runs your decision past five advisors who each think from a deliberately different angle — the Contrarian, the First Principles Thinker, the Expansionist, the Outsider, and the Executor. They answer independently and in parallel, then peer-review each other's answers *anonymously*, then a chairman synthesizes a verdict: where the council agreed, where it clashed, what the peer review caught, the recommendation, and the one thing to do first.
+
+```
+/council should I launch a $97 workshop or a $497 course?
+```
+
+Use it when being wrong is expensive and there's a real tradeoff. Skip it for questions with one right answer — five advisors on a factual lookup is theatre, and the skill is written to tell you so.
+
+Skill by [Ole Lehmann](https://x.com/itsolelehmann), adapted from Andrej Karpathy's [LLM Council](https://github.com/karpathy/llm-council); ported from [aiwithremy/claude-skills-llm-council](https://github.com/aiwithremy/claude-skills-llm-council). See [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) for provenance and a licensing caveat before you redistribute it.
 
 ---
 

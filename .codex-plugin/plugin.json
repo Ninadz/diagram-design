@@ -1,7 +1,7 @@
 {
   "name": "diagram-design",
-  "description": "Editorial-quality technical and product diagrams - 27 types rendered as standalone HTML with inline SVG, skinnable to match your brand, plus draw.io and Mermaid import at a chosen format, size, and level of detail",
-  "version": "2.2.0",
+  "description": "Editorial-quality technical and product diagrams - 27 types rendered as standalone HTML with inline SVG, skinnable to match your brand, plus draw.io and Mermaid import at a chosen format, size, and level of detail. Also bundles LLM Council - pressure-test a decision with five independent advisors, anonymous peer review, and a chairman's verdict",
+  "version": "2.3.0",
   "author": {
     "name": "Cathryn Lavery",
     "url": "https://github.com/cathrynlavery"
@@ -18,13 +18,16 @@
     "editorial",
     "drawio",
     "mermaid",
-    "import"
+    "import",
+    "llm-council",
+    "decision-making",
+    "multi-agent"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Diagram Design",
     "shortDescription": "Create editorial technical and product diagrams as standalone HTML.",
-    "longDescription": "Generate architecture, flowchart, sequence, state machine, ER, timeline, swimlane, quadrant, nested, tree, layers, venn, and pyramid diagrams with an opinionated editorial design system.",
+    "longDescription": "Generate architecture, flowchart, sequence, state machine, ER, timeline, swimlane, quadrant, nested, tree, layers, venn, and pyramid diagrams with an opinionated editorial design system. Also bundles the LLM Council skill: run a question through five advisors with different thinking lenses, have them peer-review each other anonymously, and synthesize a chairman's verdict.",
     "developerName": "Cathryn Lavery",
     "category": "Productivity",
     "capabilities": [
@@ -36,7 +39,8 @@
       "Make an architecture diagram of my app.",
       "Create a flowchart for this decision process.",
       "Build a sequence diagram for this workflow.",
-      "Redraw this Mermaid diagram at the right size and detail level."
+      "Redraw this Mermaid diagram at the right size and detail level.",
+      "Council this: should I ship the smaller version first?"
     ],
     "brandColor": "#b5523a"
   }
