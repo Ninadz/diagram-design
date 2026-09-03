@@ -1,0 +1,39 @@
+# ---------------------------------------------------------------------------
+# Host-side requirements for the ESP32-S3 wireless streaming display.
+#
+#   python3 -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# ffmpeg must also be installed system-wide (OpenCV shells out to the FFmpeg
+# libraries for HTTP/HLS demuxing, and `ffplay` is used for optional host-side
+# audio playback):
+#
+#   Debian/Ubuntu : sudo apt install ffmpeg
+#   macOS         : brew install ffmpeg
+#   Windows       : winget install Gyan.FFmpeg
+# ---------------------------------------------------------------------------
+
+# Resolves YouTube (and ~1800 other sites) into direct media URLs + metadata.
+yt-dlp>=2024.08.06
+
+# Frame decoding, scaling and JPEG encoding.
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Transport for the binary MJPEG stream and the JSON lyric/control channel.
+# 13.0 is the first release shipping the `websockets.asyncio` implementation
+# that this project targets.
+websockets>=13.0
+
+# ---------------------------------------------------------------------------
+# Optional extras
+# ---------------------------------------------------------------------------
+
+# Extra timed-lyric providers (Musixmatch, NetEase, Megalobiz, ...). The
+# built-in LRCLIB client in lyrics_fetcher.py needs nothing beyond the standard
+# library, so this is only a fallback for tracks LRCLIB does not have.
+syncedlyrics>=1.0.0
+
+# Only needed if you want to drive the device's BLE transport-control service
+# from this machine (see the "BLE remote control" section of the README).
+bleak>=0.22.0

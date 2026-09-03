@@ -1,0 +1,14 @@
+# PlatformIO
+firmware/.pio/
+firmware/.vscode/
+firmware/compile_commands.json
+
+# Python
+host/__pycache__/
+host/*.pyc
+host/.venv/
+host/venv/
+
+# Local overrides
+firmware/include/secrets.h
+*.lrc
