@@ -1,0 +1,6892 @@
+{
+ "fps": 30,
+ "durationInFrames": 12600,
+ "voice": {
+  "provider": "edge",
+  "name": "en-US-AndrewMultilingualNeural"
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "durationInFrames": 900,
+   "audio": {
+    "src": "audio/vo/01-hook.mp3",
+    "from": 6,
+    "durationInSeconds": 29.544
+   },
+   "beats": [
+    {
+     "id": "h1",
+     "from": 6,
+     "durationInFrames": 176,
+     "speechFrames": 166,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Everyone",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.578
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 0.676,
+       "end": 0.856
+      },
+      {
+       "text": "using",
+       "emphasis": false,
+       "start": 0.87,
+       "end": 1.356
+      },
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 1.37,
+       "end": 1.953
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 2.12,
+       "end": 2.245
+      },
+      {
+       "text": "stand",
+       "emphasis": true,
+       "start": 2.245,
+       "end": 2.578
+      },
+      {
+       "text": "out",
+       "emphasis": true,
+       "start": 2.578,
+       "end": 2.689
+      },
+      {
+       "text": "online.",
+       "emphasis": false,
+       "start": 2.703,
+       "end": 3.203
+      },
+      {
+       "text": "So",
+       "emphasis": false,
+       "start": 3.648,
+       "end": 3.801
+      },
+      {
+       "text": "why",
+       "emphasis": false,
+       "start": 3.801,
+       "end": 3.967
+      },
+      {
+       "text": "can't",
+       "emphasis": false,
+       "start": 3.981,
+       "end": 4.245
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 4.259,
+       "end": 4.412
+      },
+      {
+       "text": "tell",
+       "emphasis": false,
+       "start": 4.412,
+       "end": 4.689
+      },
+      {
+       "text": "any",
+       "emphasis": false,
+       "start": 4.689,
+       "end": 4.856
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 4.856,
+       "end": 4.926
+      },
+      {
+       "text": "them",
+       "emphasis": false,
+       "start": 4.926,
+       "end": 5.023
+      },
+      {
+       "text": "apart?",
+       "emphasis": true,
+       "start": 5.023,
+       "end": 5.481
+      }
+     ]
+    },
+    {
+     "id": "h2",
+     "from": 182,
+     "durationInFrames": 128,
+     "speechFrames": 118,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Your",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.082
+      },
+      {
+       "text": "dentist",
+       "emphasis": true,
+       "start": 0.096,
+       "end": 0.568
+      },
+      {
+       "text": "has",
+       "emphasis": false,
+       "start": 0.582,
+       "end": 0.707
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 0.707,
+       "end": 0.763
+      },
+      {
+       "text": "podcast.",
+       "emphasis": false,
+       "start": 0.777,
+       "end": 1.61
+      },
+      {
+       "text": "Your",
+       "emphasis": false,
+       "start": 2.068,
+       "end": 2.221
+      },
+      {
+       "text": "landlord",
+       "emphasis": true,
+       "start": 2.221,
+       "end": 2.721
+      },
+      {
+       "text": "has",
+       "emphasis": false,
+       "start": 2.721,
+       "end": 2.916
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 2.916,
+       "end": 2.971
+      },
+      {
+       "text": "personal",
+       "emphasis": false,
+       "start": 2.971,
+       "end": 3.443
+      },
+      {
+       "text": "brand.",
+       "emphasis": false,
+       "start": 3.457,
+       "end": 3.908
+      }
+     ]
+    },
+    {
+     "id": "h3",
+     "from": 310,
+     "durationInFrames": 182,
+     "speechFrames": 171,
+     "estimated": false,
+     "words": [
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.068
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 0.068,
+       "end": 0.193
+      },
+      {
+       "text": "competitor",
+       "emphasis": true,
+       "start": 0.207,
+       "end": 0.874
+      },
+      {
+       "text": "posted",
+       "emphasis": false,
+       "start": 0.888,
+       "end": 1.527
+      },
+      {
+       "text": "30",
+       "emphasis": true,
+       "start": 1.527,
+       "end": 1.943
+      },
+      {
+       "text": "videos",
+       "emphasis": true,
+       "start": 1.943,
+       "end": 2.61
+      },
+      {
+       "text": "this",
+       "emphasis": false,
+       "start": 2.61,
+       "end": 2.832
+      },
+      {
+       "text": "month,",
+       "emphasis": false,
+       "start": 2.832,
+       "end": 3.304
+      },
+      {
+       "text": "without",
+       "emphasis": false,
+       "start": 3.749,
+       "end": 4.124
+      },
+      {
+       "text": "appearing",
+       "emphasis": false,
+       "start": 4.124,
+       "end": 4.721
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 4.846,
+       "end": 4.943
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 4.943,
+       "end": 4.985
+      },
+      {
+       "text": "single",
+       "emphasis": true,
+       "start": 4.985,
+       "end": 5.374
+      },
+      {
+       "text": "one.",
+       "emphasis": false,
+       "start": 5.374,
+       "end": 5.666
+      }
+     ]
+    },
+    {
+     "id": "h4",
+     "from": 492,
+     "durationInFrames": 122,
+     "speechFrames": 112,
+     "estimated": false,
+     "words": [
+      {
+       "text": "It",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.054
+      },
+      {
+       "text": "looks",
+       "emphasis": false,
+       "start": 0.054,
+       "end": 0.193
+      },
+      {
+       "text": "like",
+       "emphasis": false,
+       "start": 0.193,
+       "end": 0.304
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 0.304,
+       "end": 0.36
+      },
+      {
+       "text": "gold",
+       "emphasis": true,
+       "start": 0.374,
+       "end": 0.735
+      },
+      {
+       "text": "rush.",
+       "emphasis": true,
+       "start": 0.735,
+       "end": 1.388
+      },
+      {
+       "text": "It's",
+       "emphasis": false,
+       "start": 1.832,
+       "end": 1.929
+      },
+      {
+       "text": "starting",
+       "emphasis": false,
+       "start": 1.929,
+       "end": 2.179
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 2.179,
+       "end": 2.235
+      },
+      {
+       "text": "feel",
+       "emphasis": false,
+       "start": 2.249,
+       "end": 2.541
+      },
+      {
+       "text": "like",
+       "emphasis": false,
+       "start": 2.554,
+       "end": 2.693
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 2.693,
+       "end": 2.735
+      },
+      {
+       "text": "stampede.",
+       "emphasis": true,
+       "start": 2.749,
+       "end": 3.624
+      }
+     ]
+    },
+    {
+     "id": "h5",
+     "from": 614,
+     "durationInFrames": 96,
+     "speechFrames": 85,
+     "estimated": false,
+     "words": [
+      {
+       "text": "But",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.041
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.041,
+       "end": 0.124
+      },
+      {
+       "text": "people",
+       "emphasis": false,
+       "start": 0.138,
+       "end": 0.541
+      },
+      {
+       "text": "running",
+       "emphasis": false,
+       "start": 0.541,
+       "end": 0.874
+      },
+      {
+       "text": "have",
+       "emphasis": false,
+       "start": 0.874,
+       "end": 1.291
+      },
+      {
+       "text": "spotted",
+       "emphasis": false,
+       "start": 1.374,
+       "end": 1.916
+      },
+      {
+       "text": "something",
+       "emphasis": false,
+       "start": 1.916,
+       "end": 2.332
+      },
+      {
+       "text": "real.",
+       "emphasis": true,
+       "start": 2.332,
+       "end": 2.763
+      }
+     ]
+    },
+    {
+     "id": "h6",
+     "from": 710,
+     "durationInFrames": 190,
+     "speechFrames": 181,
+     "estimated": false,
+     "words": [
+      {
+       "text": "By",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.068
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.068,
+       "end": 0.138
+      },
+      {
+       "text": "end",
+       "emphasis": false,
+       "start": 0.138,
+       "end": 0.374
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 0.374,
+       "end": 0.471
+      },
+      {
+       "text": "this,",
+       "emphasis": false,
+       "start": 0.471,
+       "end": 0.832
+      },
+      {
+       "text": "you'll",
+       "emphasis": false,
+       "start": 0.846,
+       "end": 0.957
+      },
+      {
+       "text": "know",
+       "emphasis": false,
+       "start": 0.957,
+       "end": 1.152
+      },
+      {
+       "text": "what",
+       "emphasis": false,
+       "start": 1.152,
+       "end": 1.277
+      },
+      {
+       "text": "they",
+       "emphasis": false,
+       "start": 1.277,
+       "end": 1.402
+      },
+      {
+       "text": "saw,",
+       "emphasis": true,
+       "start": 1.402,
+       "end": 1.902
+      },
+      {
+       "text": "why",
+       "emphasis": false,
+       "start": 2.166,
+       "end": 2.443
+      },
+      {
+       "text": "most",
+       "emphasis": false,
+       "start": 2.443,
+       "end": 2.818
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 2.818,
+       "end": 2.86
+      },
+      {
+       "text": "them",
+       "emphasis": false,
+       "start": 2.86,
+       "end": 2.985
+      },
+      {
+       "text": "will",
+       "emphasis": false,
+       "start": 2.999,
+       "end": 3.152
+      },
+      {
+       "text": "waste",
+       "emphasis": true,
+       "start": 3.152,
+       "end": 3.541
+      },
+      {
+       "text": "it,",
+       "emphasis": false,
+       "start": 3.554,
+       "end": 3.749
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 4.054,
+       "end": 4.138
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 4.138,
+       "end": 4.207
+      },
+      {
+       "text": "10-second",
+       "emphasis": false,
+       "start": 4.221,
+       "end": 4.985
+      },
+      {
+       "text": "test",
+       "emphasis": true,
+       "start": 4.985,
+       "end": 5.374
+      },
+      {
+       "text": "so",
+       "emphasis": false,
+       "start": 5.388,
+       "end": 5.527
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 5.527,
+       "end": 5.679
+      },
+      {
+       "text": "don't.",
+       "emphasis": false,
+       "start": 5.679,
+       "end": 6.03
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "from": 900,
+   "durationInFrames": 900,
+   "audio": {
+    "src": "audio/vo/02-setup.mp3",
+    "from": 914,
+    "durationInSeconds": 29.304
+   },
+   "beats": [
+    {
+     "id": "s1",
+     "from": 914,
+     "durationInFrames": 233,
+     "speechFrames": 226,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Start",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.208
+      },
+      {
+       "text": "with",
+       "emphasis": false,
+       "start": 0.22,
+       "end": 0.317
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.317,
+       "end": 0.378
+      },
+      {
+       "text": "prize.",
+       "emphasis": true,
+       "start": 0.378,
+       "end": 0.996
+      },
+      {
+       "text": "Goldman",
+       "emphasis": false,
+       "start": 1.373,
+       "end": 1.737
+      },
+      {
+       "text": "Sachs",
+       "emphasis": false,
+       "start": 1.737,
+       "end": 2.259
+      },
+      {
+       "text": "says",
+       "emphasis": false,
+       "start": 2.465,
+       "end": 2.647
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 2.659,
+       "end": 2.756
+      },
+      {
+       "text": "creator",
+       "emphasis": false,
+       "start": 2.756,
+       "end": 3.266
+      },
+      {
+       "text": "economy",
+       "emphasis": false,
+       "start": 3.266,
+       "end": 3.861
+      },
+      {
+       "text": "could",
+       "emphasis": false,
+       "start": 4.164,
+       "end": 4.322
+      },
+      {
+       "text": "hit",
+       "emphasis": false,
+       "start": 4.334,
+       "end": 4.552
+      },
+      {
+       "text": "$480",
+       "emphasis": true,
+       "start": 4.564,
+       "end": 5.28
+      },
+      {
+       "text": "billion",
+       "emphasis": true,
+       "start": 5.414,
+       "end": 6.421
+      },
+      {
+       "text": "by",
+       "emphasis": false,
+       "start": 6.421,
+       "end": 6.777
+      },
+      {
+       "text": "2027.",
+       "emphasis": false,
+       "start": 6.777,
+       "end": 7.489
+      }
+     ]
+    },
+    {
+     "id": "s2",
+     "from": 1147,
+     "durationInFrames": 192,
+     "speechFrames": 185,
+     "estimated": false,
+     "words": [
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.033
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.034,
+       "end": 0.106
+      },
+      {
+       "text": "tools",
+       "emphasis": false,
+       "start": 0.106,
+       "end": 0.47
+      },
+      {
+       "text": "work.",
+       "emphasis": true,
+       "start": 0.47,
+       "end": 0.895
+      },
+      {
+       "text": "87%",
+       "emphasis": true,
+       "start": 1.283,
+       "end": 2.206
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 2.218,
+       "end": 2.279
+      },
+      {
+       "text": "creators",
+       "emphasis": false,
+       "start": 2.291,
+       "end": 2.849
+      },
+      {
+       "text": "who",
+       "emphasis": false,
+       "start": 2.922,
+       "end": 3.007
+      },
+      {
+       "text": "use",
+       "emphasis": false,
+       "start": 3.007,
+       "end": 3.504
+      },
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 3.626,
+       "end": 4.099
+      },
+      {
+       "text": "told",
+       "emphasis": false,
+       "start": 4.111,
+       "end": 4.402
+      },
+      {
+       "text": "Adobe",
+       "emphasis": false,
+       "start": 4.402,
+       "end": 4.936
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 5.216,
+       "end": 5.276
+      },
+      {
+       "text": "sped",
+       "emphasis": false,
+       "start": 5.276,
+       "end": 5.531
+      },
+      {
+       "text": "up",
+       "emphasis": false,
+       "start": 5.531,
+       "end": 5.64
+      },
+      {
+       "text": "their",
+       "emphasis": false,
+       "start": 5.64,
+       "end": 5.774
+      },
+      {
+       "text": "growth.",
+       "emphasis": false,
+       "start": 5.774,
+       "end": 6.134
+      }
+     ]
+    },
+    {
+     "id": "s3",
+     "from": 1339,
+     "durationInFrames": 163,
+     "speechFrames": 156,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Now",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.086
+      },
+      {
+       "text": "look",
+       "emphasis": false,
+       "start": 0.086,
+       "end": 0.208
+      },
+      {
+       "text": "at",
+       "emphasis": false,
+       "start": 0.208,
+       "end": 0.268
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.268,
+       "end": 0.378
+      },
+      {
+       "text": "odds.",
+       "emphasis": true,
+       "start": 0.378,
+       "end": 0.899
+      },
+      {
+       "text": "Only",
+       "emphasis": false,
+       "start": 1.288,
+       "end": 1.518
+      },
+      {
+       "text": "about",
+       "emphasis": false,
+       "start": 1.518,
+       "end": 1.773
+      },
+      {
+       "text": "4%",
+       "emphasis": true,
+       "start": 1.785,
+       "end": 2.489
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 2.489,
+       "end": 2.538
+      },
+      {
+       "text": "creators",
+       "emphasis": false,
+       "start": 2.55,
+       "end": 3.096
+      },
+      {
+       "text": "make",
+       "emphasis": false,
+       "start": 3.108,
+       "end": 3.327
+      },
+      {
+       "text": "more",
+       "emphasis": false,
+       "start": 3.339,
+       "end": 3.594
+      },
+      {
+       "text": "than",
+       "emphasis": false,
+       "start": 3.594,
+       "end": 3.679
+      },
+      {
+       "text": "$100,000",
+       "emphasis": false,
+       "start": 3.691,
+       "end": 4.674
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 4.686,
+       "end": 4.71
+      },
+      {
+       "text": "year.",
+       "emphasis": false,
+       "start": 4.722,
+       "end": 5.147
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "from": 1502,
+     "durationInFrames": 124,
+     "speechFrames": 116,
+     "estimated": false,
+     "words": [
+      {
+       "text": "So",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.198
+      },
+      {
+       "text": "why",
+       "emphasis": false,
+       "start": 0.416,
+       "end": 0.598
+      },
+      {
+       "text": "would",
+       "emphasis": false,
+       "start": 0.598,
+       "end": 0.707
+      },
+      {
+       "text": "everyone",
+       "emphasis": true,
+       "start": 0.707,
+       "end": 1.059
+      },
+      {
+       "text": "start",
+       "emphasis": false,
+       "start": 1.071,
+       "end": 1.399
+      },
+      {
+       "text": "running,",
+       "emphasis": true,
+       "start": 1.411,
+       "end": 1.751
+      },
+      {
+       "text": "all",
+       "emphasis": false,
+       "start": 2.127,
+       "end": 2.346
+      },
+      {
+       "text": "at",
+       "emphasis": false,
+       "start": 2.346,
+       "end": 2.419
+      },
+      {
+       "text": "once,",
+       "emphasis": false,
+       "start": 2.419,
+       "end": 2.916
+      },
+      {
+       "text": "at",
+       "emphasis": false,
+       "start": 3.001,
+       "end": 3.098
+      },
+      {
+       "text": "odds",
+       "emphasis": false,
+       "start": 3.11,
+       "end": 3.341
+      },
+      {
+       "text": "like",
+       "emphasis": false,
+       "start": 3.341,
+       "end": 3.511
+      },
+      {
+       "text": "that?",
+       "emphasis": false,
+       "start": 3.523,
+       "end": 3.826
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "from": 1626,
+     "durationInFrames": 174,
+     "speechFrames": 166,
+     "estimated": false,
+     "words": [
+      {
+       "text": "To",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.074
+      },
+      {
+       "text": "answer",
+       "emphasis": false,
+       "start": 0.074,
+       "end": 0.39
+      },
+      {
+       "text": "that,",
+       "emphasis": false,
+       "start": 0.39,
+       "end": 0.681
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 1.118,
+       "end": 1.203
+      },
+      {
+       "text": "need",
+       "emphasis": false,
+       "start": 1.203,
+       "end": 1.312
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 1.312,
+       "end": 1.361
+      },
+      {
+       "text": "see",
+       "emphasis": false,
+       "start": 1.361,
+       "end": 1.628
+      },
+      {
+       "text": "three",
+       "emphasis": false,
+       "start": 1.64,
+       "end": 2.198
+      },
+      {
+       "text": "things:",
+       "emphasis": false,
+       "start": 2.21,
+       "end": 2.853
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 3.205,
+       "end": 3.254
+      },
+      {
+       "text": "street,",
+       "emphasis": true,
+       "start": 3.266,
+       "end": 3.812
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 4.103,
+       "end": 4.128
+      },
+      {
+       "text": "machine,",
+       "emphasis": true,
+       "start": 4.128,
+       "end": 4.698
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 4.941,
+       "end": 5.013
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 5.026,
+       "end": 5.062
+      },
+      {
+       "text": "trap.",
+       "emphasis": true,
+       "start": 5.062,
+       "end": 5.487
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "from": 1800,
+   "durationInFrames": 2700,
+   "audio": {
+    "src": "audio/vo/03-street.mp3",
+    "from": 1853,
+    "durationInSeconds": 88.008
+   },
+   "beats": [
+    {
+     "id": "a1",
+     "from": 1853,
+     "durationInFrames": 205,
+     "speechFrames": 197,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Picture",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.259
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.259,
+       "end": 0.432
+      },
+      {
+       "text": "busiest",
+       "emphasis": false,
+       "start": 0.512,
+       "end": 1.083
+      },
+      {
+       "text": "street",
+       "emphasis": true,
+       "start": 1.097,
+       "end": 1.522
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 1.602,
+       "end": 1.708
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 1.708,
+       "end": 1.775
+      },
+      {
+       "text": "world.",
+       "emphasis": false,
+       "start": 1.775,
+       "end": 2.254
+      },
+      {
+       "text": "Billions",
+       "emphasis": false,
+       "start": 2.666,
+       "end": 3.145
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 3.145,
+       "end": 3.211
+      },
+      {
+       "text": "people",
+       "emphasis": false,
+       "start": 3.211,
+       "end": 3.583
+      },
+      {
+       "text": "walk",
+       "emphasis": false,
+       "start": 3.583,
+       "end": 3.929
+      },
+      {
+       "text": "down",
+       "emphasis": false,
+       "start": 3.942,
+       "end": 4.235
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 4.235,
+       "end": 4.421
+      },
+      {
+       "text": "every",
+       "emphasis": false,
+       "start": 4.647,
+       "end": 4.9
+      },
+      {
+       "text": "day.",
+       "emphasis": false,
+       "start": 4.9,
+       "end": 5.312
+      },
+      {
+       "text": "We",
+       "emphasis": false,
+       "start": 5.751,
+       "end": 5.804
+      },
+      {
+       "text": "call",
+       "emphasis": false,
+       "start": 5.804,
+       "end": 6.004
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 6.004,
+       "end": 6.057
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 6.057,
+       "end": 6.123
+      },
+      {
+       "text": "feed.",
+       "emphasis": true,
+       "start": 6.123,
+       "end": 6.522
+      }
+     ]
+    },
+    {
+     "id": "a2",
+     "from": 2058,
+     "durationInFrames": 266,
+     "speechFrames": 258,
+     "estimated": false,
+     "words": [
+      {
+       "text": "A",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.016
+      },
+      {
+       "text": "social",
+       "emphasis": false,
+       "start": 0.03,
+       "end": 0.375
+      },
+      {
+       "text": "media",
+       "emphasis": false,
+       "start": 0.375,
+       "end": 0.694
+      },
+      {
+       "text": "presence",
+       "emphasis": false,
+       "start": 0.708,
+       "end": 1.253
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 1.479,
+       "end": 1.599
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 1.599,
+       "end": 1.758
+      },
+      {
+       "text": "shop",
+       "emphasis": false,
+       "start": 1.758,
+       "end": 2.184
+      },
+      {
+       "text": "window",
+       "emphasis": true,
+       "start": 2.184,
+       "end": 2.583
+      },
+      {
+       "text": "on",
+       "emphasis": false,
+       "start": 2.583,
+       "end": 2.689
+      },
+      {
+       "text": "that",
+       "emphasis": false,
+       "start": 2.689,
+       "end": 2.889
+      },
+      {
+       "text": "street.",
+       "emphasis": false,
+       "start": 2.902,
+       "end": 3.314
+      },
+      {
+       "text": "People",
+       "emphasis": false,
+       "start": 3.753,
+       "end": 4.045
+      },
+      {
+       "text": "glance",
+       "emphasis": false,
+       "start": 4.046,
+       "end": 4.577
+      },
+      {
+       "text": "in,",
+       "emphasis": false,
+       "start": 4.591,
+       "end": 4.923
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 5.202,
+       "end": 5.269
+      },
+      {
+       "text": "decide",
+       "emphasis": false,
+       "start": 5.282,
+       "end": 5.694
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 5.694,
+       "end": 5.748
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 5.761,
+       "end": 5.788
+      },
+      {
+       "text": "heartbeat:",
+       "emphasis": false,
+       "start": 5.788,
+       "end": 6.319
+      },
+      {
+       "text": "walk",
+       "emphasis": false,
+       "start": 6.772,
+       "end": 7.117
+      },
+      {
+       "text": "on,",
+       "emphasis": true,
+       "start": 7.117,
+       "end": 7.436
+      },
+      {
+       "text": "or",
+       "emphasis": false,
+       "start": 7.716,
+       "end": 7.849
+      },
+      {
+       "text": "walk",
+       "emphasis": false,
+       "start": 7.849,
+       "end": 8.234
+      },
+      {
+       "text": "in.",
+       "emphasis": true,
+       "start": 8.248,
+       "end": 8.487
+      }
+     ]
+    },
+    {
+     "id": "a3",
+     "from": 2324,
+     "durationInFrames": 356,
+     "speechFrames": 348,
+     "estimated": false,
+     "words": [
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.109
+      },
+      {
+       "text": "unlike",
+       "emphasis": false,
+       "start": 0.123,
+       "end": 0.495
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 0.495,
+       "end": 0.548
+      },
+      {
+       "text": "real",
+       "emphasis": false,
+       "start": 0.548,
+       "end": 0.974
+      },
+      {
+       "text": "window,",
+       "emphasis": false,
+       "start": 0.974,
+       "end": 1.506
+      },
+      {
+       "text": "this",
+       "emphasis": false,
+       "start": 1.931,
+       "end": 2.117
+      },
+      {
+       "text": "one",
+       "emphasis": false,
+       "start": 2.117,
+       "end": 2.317
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 2.317,
+       "end": 2.476
+      },
+      {
+       "text": "open",
+       "emphasis": false,
+       "start": 2.49,
+       "end": 2.835
+      },
+      {
+       "text": "all",
+       "emphasis": false,
+       "start": 2.955,
+       "end": 3.221
+      },
+      {
+       "text": "night,",
+       "emphasis": true,
+       "start": 3.221,
+       "end": 3.66
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 4.072,
+       "end": 4.298
+      },
+      {
+       "text": "every",
+       "emphasis": false,
+       "start": 4.444,
+       "end": 4.777
+      },
+      {
+       "text": "city",
+       "emphasis": false,
+       "start": 4.777,
+       "end": 5.123
+      },
+      {
+       "text": "at",
+       "emphasis": false,
+       "start": 5.123,
+       "end": 5.189
+      },
+      {
+       "text": "once.",
+       "emphasis": false,
+       "start": 5.189,
+       "end": 5.721
+      },
+      {
+       "text": "Before",
+       "emphasis": false,
+       "start": 6.147,
+       "end": 6.479
+      },
+      {
+       "text": "anyone",
+       "emphasis": false,
+       "start": 6.492,
+       "end": 6.838
+      },
+      {
+       "text": "hires",
+       "emphasis": true,
+       "start": 6.838,
+       "end": 7.45
+      },
+      {
+       "text": "you,",
+       "emphasis": false,
+       "start": 7.45,
+       "end": 7.702
+      },
+      {
+       "text": "books",
+       "emphasis": true,
+       "start": 8.181,
+       "end": 8.5
+      },
+      {
+       "text": "you,",
+       "emphasis": false,
+       "start": 8.514,
+       "end": 8.806
+      },
+      {
+       "text": "or",
+       "emphasis": false,
+       "start": 9.338,
+       "end": 9.484
+      },
+      {
+       "text": "buys",
+       "emphasis": true,
+       "start": 9.484,
+       "end": 9.897
+      },
+      {
+       "text": "from",
+       "emphasis": false,
+       "start": 9.897,
+       "end": 10.069
+      },
+      {
+       "text": "you,",
+       "emphasis": false,
+       "start": 10.069,
+       "end": 10.242
+      },
+      {
+       "text": "they",
+       "emphasis": false,
+       "start": 10.681,
+       "end": 10.788
+      },
+      {
+       "text": "look",
+       "emphasis": false,
+       "start": 10.788,
+       "end": 10.974
+      },
+      {
+       "text": "through",
+       "emphasis": false,
+       "start": 10.974,
+       "end": 11.413
+      },
+      {
+       "text": "it.",
+       "emphasis": false,
+       "start": 11.413,
+       "end": 11.599
+      }
+     ]
+    },
+    {
+     "id": "a4",
+     "from": 2680,
+     "durationInFrames": 99,
+     "speechFrames": 89,
+     "estimated": false,
+     "words": [
+      {
+       "text": "For",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.159
+      },
+      {
+       "text": "years,",
+       "emphasis": false,
+       "start": 0.159,
+       "end": 0.824
+      },
+      {
+       "text": "two",
+       "emphasis": false,
+       "start": 1.077,
+       "end": 1.289
+      },
+      {
+       "text": "locks",
+       "emphasis": true,
+       "start": 1.289,
+       "end": 1.635
+      },
+      {
+       "text": "kept",
+       "emphasis": false,
+       "start": 1.635,
+       "end": 1.968
+      },
+      {
+       "text": "most",
+       "emphasis": false,
+       "start": 1.981,
+       "end": 2.34
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 2.353,
+       "end": 2.42
+      },
+      {
+       "text": "us",
+       "emphasis": false,
+       "start": 2.42,
+       "end": 2.606
+      },
+      {
+       "text": "out.",
+       "emphasis": false,
+       "start": 2.606,
+       "end": 2.938
+      }
+     ]
+    },
+    {
+     "id": "a5",
+     "from": 2779,
+     "durationInFrames": 232,
+     "speechFrames": 224,
+     "estimated": false,
+     "words": [
+      {
+       "text": "The",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.033
+      },
+      {
+       "text": "first",
+       "emphasis": false,
+       "start": 0.033,
+       "end": 0.392
+      },
+      {
+       "text": "lock",
+       "emphasis": false,
+       "start": 0.392,
+       "end": 0.738
+      },
+      {
+       "text": "was",
+       "emphasis": false,
+       "start": 0.751,
+       "end": 0.924
+      },
+      {
+       "text": "location.",
+       "emphasis": true,
+       "start": 0.937,
+       "end": 1.575
+      },
+      {
+       "text": "Your",
+       "emphasis": false,
+       "start": 2.014,
+       "end": 2.134
+      },
+      {
+       "text": "window",
+       "emphasis": false,
+       "start": 2.134,
+       "end": 2.639
+      },
+      {
+       "text": "only",
+       "emphasis": false,
+       "start": 2.759,
+       "end": 3.105
+      },
+      {
+       "text": "faced",
+       "emphasis": false,
+       "start": 3.105,
+       "end": 3.464
+      },
+      {
+       "text": "people",
+       "emphasis": false,
+       "start": 3.477,
+       "end": 3.796
+      },
+      {
+       "text": "who",
+       "emphasis": false,
+       "start": 3.796,
+       "end": 3.942
+      },
+      {
+       "text": "already",
+       "emphasis": false,
+       "start": 3.942,
+       "end": 4.262
+      },
+      {
+       "text": "knew",
+       "emphasis": true,
+       "start": 4.262,
+       "end": 4.474
+      },
+      {
+       "text": "you.",
+       "emphasis": false,
+       "start": 4.488,
+       "end": 4.78
+      },
+      {
+       "text": "No",
+       "emphasis": false,
+       "start": 5.219,
+       "end": 5.458
+      },
+      {
+       "text": "followers,",
+       "emphasis": false,
+       "start": 5.472,
+       "end": 6.19
+      },
+      {
+       "text": "no",
+       "emphasis": false,
+       "start": 6.429,
+       "end": 6.695
+      },
+      {
+       "text": "foot",
+       "emphasis": false,
+       "start": 6.708,
+       "end": 6.908
+      },
+      {
+       "text": "traffic.",
+       "emphasis": false,
+       "start": 6.908,
+       "end": 7.466
+      }
+     ]
+    },
+    {
+     "id": "a6",
+     "from": 3011,
+     "durationInFrames": 272,
+     "speechFrames": 264,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Then",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.059
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.059,
+       "end": 0.139
+      },
+      {
+       "text": "feeds",
+       "emphasis": false,
+       "start": 0.139,
+       "end": 0.658
+      },
+      {
+       "text": "started",
+       "emphasis": false,
+       "start": 0.671,
+       "end": 1.176
+      },
+      {
+       "text": "recommending",
+       "emphasis": false,
+       "start": 1.309,
+       "end": 2.014
+      },
+      {
+       "text": "strangers.",
+       "emphasis": true,
+       "start": 2.028,
+       "end": 2.825
+      },
+      {
+       "text": "TikTok",
+       "emphasis": false,
+       "start": 3.251,
+       "end": 3.73
+      },
+      {
+       "text": "says",
+       "emphasis": false,
+       "start": 3.876,
+       "end": 4.129
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 4.129,
+       "end": 4.208
+      },
+      {
+       "text": "outright:",
+       "emphasis": false,
+       "start": 4.208,
+       "end": 4.794
+      },
+      {
+       "text": "follower",
+       "emphasis": false,
+       "start": 5.232,
+       "end": 5.671
+      },
+      {
+       "text": "count",
+       "emphasis": false,
+       "start": 5.684,
+       "end": 6.07
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 6.256,
+       "end": 6.389
+      },
+      {
+       "text": "not",
+       "emphasis": true,
+       "start": 6.403,
+       "end": 6.708
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 6.708,
+       "end": 6.762
+      },
+      {
+       "text": "direct",
+       "emphasis": true,
+       "start": 6.762,
+       "end": 7.107
+      },
+      {
+       "text": "factor",
+       "emphasis": true,
+       "start": 7.107,
+       "end": 7.692
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 7.706,
+       "end": 7.825
+      },
+      {
+       "text": "what",
+       "emphasis": false,
+       "start": 7.839,
+       "end": 7.985
+      },
+      {
+       "text": "gets",
+       "emphasis": false,
+       "start": 7.998,
+       "end": 8.184
+      },
+      {
+       "text": "recommended.",
+       "emphasis": false,
+       "start": 8.198,
+       "end": 8.8
+      }
+     ]
+    },
+    {
+     "id": "a7",
+     "from": 3283,
+     "durationInFrames": 139,
+     "speechFrames": 130,
+     "estimated": false,
+     "words": [
+      {
+       "text": "So",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.139
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 0.139,
+       "end": 0.219
+      },
+      {
+       "text": "baker",
+       "emphasis": false,
+       "start": 0.232,
+       "end": 0.605
+      },
+      {
+       "text": "with",
+       "emphasis": false,
+       "start": 0.605,
+       "end": 0.764
+      },
+      {
+       "text": "zero",
+       "emphasis": true,
+       "start": 0.764,
+       "end": 1.163
+      },
+      {
+       "text": "followers",
+       "emphasis": false,
+       "start": 1.163,
+       "end": 1.695
+      },
+      {
+       "text": "can",
+       "emphasis": false,
+       "start": 1.775,
+       "end": 1.948
+      },
+      {
+       "text": "wake",
+       "emphasis": false,
+       "start": 1.948,
+       "end": 2.214
+      },
+      {
+       "text": "up",
+       "emphasis": false,
+       "start": 2.227,
+       "end": 2.373
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 2.387,
+       "end": 2.466
+      },
+      {
+       "text": "front",
+       "emphasis": false,
+       "start": 2.466,
+       "end": 3.078
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 3.224,
+       "end": 3.304
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 3.317,
+       "end": 3.357
+      },
+      {
+       "text": "million",
+       "emphasis": true,
+       "start": 3.357,
+       "end": 3.836
+      },
+      {
+       "text": "people.",
+       "emphasis": false,
+       "start": 3.849,
+       "end": 4.308
+      }
+     ]
+    },
+    {
+     "id": "a8",
+     "from": 3422,
+     "durationInFrames": 222,
+     "speechFrames": 215,
+     "estimated": false,
+     "words": [
+      {
+       "text": "The",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.023
+      },
+      {
+       "text": "second",
+       "emphasis": false,
+       "start": 0.023,
+       "end": 0.395
+      },
+      {
+       "text": "lock",
+       "emphasis": false,
+       "start": 0.395,
+       "end": 0.701
+      },
+      {
+       "text": "was",
+       "emphasis": false,
+       "start": 0.701,
+       "end": 0.874
+      },
+      {
+       "text": "rent.",
+       "emphasis": true,
+       "start": 0.887,
+       "end": 1.286
+      },
+      {
+       "text": "One",
+       "emphasis": false,
+       "start": 1.725,
+       "end": 1.924
+      },
+      {
+       "text": "decent",
+       "emphasis": false,
+       "start": 1.924,
+       "end": 2.257
+      },
+      {
+       "text": "video",
+       "emphasis": false,
+       "start": 2.27,
+       "end": 2.776
+      },
+      {
+       "text": "meant",
+       "emphasis": false,
+       "start": 2.869,
+       "end": 3.055
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 3.055,
+       "end": 3.108
+      },
+      {
+       "text": "camera,",
+       "emphasis": true,
+       "start": 3.108,
+       "end": 3.72
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 4.145,
+       "end": 4.185
+      },
+      {
+       "text": "script,",
+       "emphasis": true,
+       "start": 4.198,
+       "end": 4.784
+      },
+      {
+       "text": "an",
+       "emphasis": false,
+       "start": 5.209,
+       "end": 5.342
+      },
+      {
+       "text": "editor,",
+       "emphasis": true,
+       "start": 5.355,
+       "end": 5.847
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 6.127,
+       "end": 6.206
+      },
+      {
+       "text": "most",
+       "emphasis": false,
+       "start": 6.206,
+       "end": 6.526
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 6.539,
+       "end": 6.579
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 6.579,
+       "end": 6.672
+      },
+      {
+       "text": "weekend.",
+       "emphasis": true,
+       "start": 6.685,
+       "end": 7.138
+      }
+     ]
+    },
+    {
+     "id": "a9",
+     "from": 3644,
+     "durationInFrames": 224,
+     "speechFrames": 217,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Then",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.139
+      },
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 0.206,
+       "end": 0.645
+      },
+      {
+       "text": "cut",
+       "emphasis": false,
+       "start": 0.658,
+       "end": 0.924
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.924,
+       "end": 1.004
+      },
+      {
+       "text": "rent",
+       "emphasis": false,
+       "start": 1.004,
+       "end": 1.389
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 1.575,
+       "end": 1.682
+      },
+      {
+       "text": "almost",
+       "emphasis": false,
+       "start": 1.682,
+       "end": 2.107
+      },
+      {
+       "text": "nothing.",
+       "emphasis": true,
+       "start": 2.121,
+       "end": 2.533
+      },
+      {
+       "text": "93%",
+       "emphasis": true,
+       "start": 2.972,
+       "end": 3.996
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 3.996,
+       "end": 4.062
+      },
+      {
+       "text": "creators",
+       "emphasis": false,
+       "start": 4.062,
+       "end": 4.607
+      },
+      {
+       "text": "say",
+       "emphasis": false,
+       "start": 4.74,
+       "end": 5.179
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 5.365,
+       "end": 5.445
+      },
+      {
+       "text": "helps",
+       "emphasis": false,
+       "start": 5.458,
+       "end": 5.738
+      },
+      {
+       "text": "them",
+       "emphasis": false,
+       "start": 5.738,
+       "end": 5.871
+      },
+      {
+       "text": "make",
+       "emphasis": false,
+       "start": 5.871,
+       "end": 6.097
+      },
+      {
+       "text": "things",
+       "emphasis": false,
+       "start": 6.11,
+       "end": 6.469
+      },
+      {
+       "text": "faster.",
+       "emphasis": false,
+       "start": 6.469,
+       "end": 7.161
+      }
+     ]
+    },
+    {
+     "id": "a10",
+     "from": 3868,
+     "durationInFrames": 212,
+     "speechFrames": 204,
+     "estimated": false,
+     "words": [
+      {
+       "text": "By",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.046
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.046,
+       "end": 0.126
+      },
+      {
+       "text": "end",
+       "emphasis": false,
+       "start": 0.126,
+       "end": 0.432
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 0.432,
+       "end": 0.525
+      },
+      {
+       "text": "2025,",
+       "emphasis": false,
+       "start": 0.525,
+       "end": 1.575
+      },
+      {
+       "text": "more",
+       "emphasis": false,
+       "start": 2.081,
+       "end": 2.293
+      },
+      {
+       "text": "than",
+       "emphasis": false,
+       "start": 2.293,
+       "end": 2.4
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 2.4,
+       "end": 2.44
+      },
+      {
+       "text": "million",
+       "emphasis": true,
+       "start": 2.44,
+       "end": 2.945
+      },
+      {
+       "text": "channels",
+       "emphasis": true,
+       "start": 2.958,
+       "end": 3.371
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 3.371,
+       "end": 3.424
+      },
+      {
+       "text": "day",
+       "emphasis": true,
+       "start": 3.424,
+       "end": 3.849
+      },
+      {
+       "text": "were",
+       "emphasis": false,
+       "start": 3.942,
+       "end": 4.089
+      },
+      {
+       "text": "using",
+       "emphasis": false,
+       "start": 4.102,
+       "end": 4.594
+      },
+      {
+       "text": "YouTube's",
+       "emphasis": false,
+       "start": 4.594,
+       "end": 5.512
+      },
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 5.724,
+       "end": 6.097
+      },
+      {
+       "text": "tools.",
+       "emphasis": false,
+       "start": 6.097,
+       "end": 6.735
+      }
+     ]
+    },
+    {
+     "id": "a11",
+     "from": 4080,
+     "durationInFrames": 105,
+     "speechFrames": 95,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Two",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.123
+      },
+      {
+       "text": "locks.",
+       "emphasis": true,
+       "start": 0.123,
+       "end": 0.694
+      },
+      {
+       "text": "Both",
+       "emphasis": false,
+       "start": 1.133,
+       "end": 1.426
+      },
+      {
+       "text": "open.",
+       "emphasis": true,
+       "start": 1.439,
+       "end": 1.785
+      },
+      {
+       "text": "At",
+       "emphasis": false,
+       "start": 2.224,
+       "end": 2.303
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 2.304,
+       "end": 2.37
+      },
+      {
+       "text": "same",
+       "emphasis": false,
+       "start": 2.383,
+       "end": 2.689
+      },
+      {
+       "text": "time.",
+       "emphasis": true,
+       "start": 2.702,
+       "end": 3.088
+      }
+     ]
+    },
+    {
+     "id": "a12",
+     "from": 4185,
+     "durationInFrames": 315,
+     "speechFrames": 307,
+     "estimated": false,
+     "words": [
+      {
+       "text": "That's",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.169
+      },
+      {
+       "text": "why",
+       "emphasis": false,
+       "start": 0.169,
+       "end": 0.355
+      },
+      {
+       "text": "it's",
+       "emphasis": false,
+       "start": 0.355,
+       "end": 0.475
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 0.488,
+       "end": 0.581
+      },
+      {
+       "text": "dentist,",
+       "emphasis": false,
+       "start": 0.581,
+       "end": 1.206
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 1.406,
+       "end": 1.459
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 1.472,
+       "end": 1.605
+      },
+      {
+       "text": "landlord,",
+       "emphasis": false,
+       "start": 1.619,
+       "end": 2.19
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 2.589,
+       "end": 2.669
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 2.669,
+       "end": 2.776
+      },
+      {
+       "text": "competitor.",
+       "emphasis": false,
+       "start": 2.776,
+       "end": 3.454
+      },
+      {
+       "text": "The",
+       "emphasis": false,
+       "start": 3.879,
+       "end": 3.959
+      },
+      {
+       "text": "best",
+       "emphasis": false,
+       "start": 3.972,
+       "end": 4.238
+      },
+      {
+       "text": "shop",
+       "emphasis": false,
+       "start": 4.238,
+       "end": 4.557
+      },
+      {
+       "text": "windows",
+       "emphasis": false,
+       "start": 4.571,
+       "end": 4.996
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 5.01,
+       "end": 5.103
+      },
+      {
+       "text": "history",
+       "emphasis": false,
+       "start": 5.103,
+       "end": 5.834
+      },
+      {
+       "text": "just",
+       "emphasis": false,
+       "start": 5.994,
+       "end": 6.22
+      },
+      {
+       "text": "opened",
+       "emphasis": false,
+       "start": 6.233,
+       "end": 6.539
+      },
+      {
+       "text": "up",
+       "emphasis": false,
+       "start": 6.552,
+       "end": 6.698
+      },
+      {
+       "text": "for",
+       "emphasis": false,
+       "start": 6.712,
+       "end": 6.938
+      },
+      {
+       "text": "almost",
+       "emphasis": false,
+       "start": 7.004,
+       "end": 7.51
+      },
+      {
+       "text": "nothing,",
+       "emphasis": true,
+       "start": 7.523,
+       "end": 8.002
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 8.427,
+       "end": 8.56
+      },
+      {
+       "text": "nobody",
+       "emphasis": false,
+       "start": 8.573,
+       "end": 8.999
+      },
+      {
+       "text": "wants",
+       "emphasis": false,
+       "start": 9.012,
+       "end": 9.225
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 9.238,
+       "end": 9.305
+      },
+      {
+       "text": "be",
+       "emphasis": false,
+       "start": 9.305,
+       "end": 9.411
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 9.411,
+       "end": 9.491
+      },
+      {
+       "text": "last",
+       "emphasis": true,
+       "start": 9.504,
+       "end": 9.85
+      },
+      {
+       "text": "one",
+       "emphasis": false,
+       "start": 9.863,
+       "end": 10.01
+      },
+      {
+       "text": "in.",
+       "emphasis": false,
+       "start": 10.01,
+       "end": 10.209
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "machine",
+   "from": 4500,
+   "durationInFrames": 3150,
+   "audio": {
+    "src": "audio/vo/04-machine.mp3",
+    "from": 4553,
+    "durationInSeconds": 103.008
+   },
+   "beats": [
+    {
+     "id": "b1",
+     "from": 4553,
+     "durationInFrames": 148,
+     "speechFrames": 137,
+     "estimated": false,
+     "words": [
+      {
+       "text": "So",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.144
+      },
+      {
+       "text": "what",
+       "emphasis": false,
+       "start": 0.144,
+       "end": 0.243
+      },
+      {
+       "text": "do",
+       "emphasis": false,
+       "start": 0.244,
+       "end": 0.286
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 0.286,
+       "end": 0.386
+      },
+      {
+       "text": "do",
+       "emphasis": false,
+       "start": 0.386,
+       "end": 0.684
+      },
+      {
+       "text": "with",
+       "emphasis": false,
+       "start": 0.755,
+       "end": 0.897
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 0.897,
+       "end": 0.925
+      },
+      {
+       "text": "nearly",
+       "emphasis": false,
+       "start": 0.925,
+       "end": 1.437
+      },
+      {
+       "text": "free",
+       "emphasis": false,
+       "start": 1.437,
+       "end": 1.763
+      },
+      {
+       "text": "window?",
+       "emphasis": false,
+       "start": 1.763,
+       "end": 2.403
+      },
+      {
+       "text": "You",
+       "emphasis": false,
+       "start": 2.843,
+       "end": 2.942
+      },
+      {
+       "text": "build",
+       "emphasis": false,
+       "start": 2.957,
+       "end": 3.198
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 3.198,
+       "end": 3.226
+      },
+      {
+       "text": "machine",
+       "emphasis": true,
+       "start": 3.226,
+       "end": 3.752
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 3.752,
+       "end": 3.866
+      },
+      {
+       "text": "fill",
+       "emphasis": false,
+       "start": 3.88,
+       "end": 4.334
+      },
+      {
+       "text": "it.",
+       "emphasis": false,
+       "start": 4.334,
+       "end": 4.542
+      }
+     ]
+    },
+    {
+     "id": "b2",
+     "from": 4701,
+     "durationInFrames": 249,
+     "speechFrames": 238,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Here's",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.12
+      },
+      {
+       "text": "how",
+       "emphasis": false,
+       "start": 0.12,
+       "end": 0.276
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 0.29,
+       "end": 0.376
+      },
+      {
+       "text": "runs.",
+       "emphasis": false,
+       "start": 0.376,
+       "end": 0.915
+      },
+      {
+       "text": "One",
+       "emphasis": false,
+       "start": 1.37,
+       "end": 1.484
+      },
+      {
+       "text": "idea",
+       "emphasis": true,
+       "start": 1.498,
+       "end": 1.91
+      },
+      {
+       "text": "goes",
+       "emphasis": false,
+       "start": 1.924,
+       "end": 2.279
+      },
+      {
+       "text": "in.",
+       "emphasis": false,
+       "start": 2.279,
+       "end": 2.577
+      },
+      {
+       "text": "Say",
+       "emphasis": false,
+       "start": 3.046,
+       "end": 3.245
+      },
+      {
+       "text": "our",
+       "emphasis": false,
+       "start": 3.245,
+       "end": 3.373
+      },
+      {
+       "text": "baker",
+       "emphasis": false,
+       "start": 3.373,
+       "end": 3.87
+      },
+      {
+       "text": "wants",
+       "emphasis": false,
+       "start": 3.87,
+       "end": 4.111
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 4.126,
+       "end": 4.239
+      },
+      {
+       "text": "explain",
+       "emphasis": false,
+       "start": 4.253,
+       "end": 4.864
+      },
+      {
+       "text": "why",
+       "emphasis": false,
+       "start": 4.864,
+       "end": 5.191
+      },
+      {
+       "text": "her",
+       "emphasis": false,
+       "start": 5.191,
+       "end": 5.376
+      },
+      {
+       "text": "sourdough",
+       "emphasis": false,
+       "start": 5.376,
+       "end": 6.157
+      },
+      {
+       "text": "keeps",
+       "emphasis": false,
+       "start": 6.597,
+       "end": 6.938
+      },
+      {
+       "text": "coming",
+       "emphasis": false,
+       "start": 6.938,
+       "end": 7.222
+      },
+      {
+       "text": "out",
+       "emphasis": false,
+       "start": 7.236,
+       "end": 7.393
+      },
+      {
+       "text": "flat.",
+       "emphasis": true,
+       "start": 7.393,
+       "end": 7.904
+      }
+     ]
+    },
+    {
+     "id": "b3",
+     "from": 4950,
+     "durationInFrames": 250,
+     "speechFrames": 239,
+     "estimated": false,
+     "words": [
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.339
+      },
+      {
+       "text": "pulls",
+       "emphasis": false,
+       "start": 0.353,
+       "end": 0.736
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.736,
+       "end": 0.822
+      },
+      {
+       "text": "research",
+       "emphasis": true,
+       "start": 0.822,
+       "end": 1.504
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 1.631,
+       "end": 1.788
+      },
+      {
+       "text": "roughs",
+       "emphasis": false,
+       "start": 1.802,
+       "end": 2.129
+      },
+      {
+       "text": "out",
+       "emphasis": false,
+       "start": 2.129,
+       "end": 2.214
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 2.228,
+       "end": 2.256
+      },
+      {
+       "text": "script.",
+       "emphasis": true,
+       "start": 2.256,
+       "end": 2.782
+      },
+      {
+       "text": "It",
+       "emphasis": false,
+       "start": 3.236,
+       "end": 3.322
+      },
+      {
+       "text": "cleans",
+       "emphasis": false,
+       "start": 3.322,
+       "end": 3.663
+      },
+      {
+       "text": "up",
+       "emphasis": false,
+       "start": 3.663,
+       "end": 3.776
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 3.776,
+       "end": 3.89
+      },
+      {
+       "text": "audio,",
+       "emphasis": false,
+       "start": 3.89,
+       "end": 4.515
+      },
+      {
+       "text": "cuts",
+       "emphasis": true,
+       "start": 4.827,
+       "end": 5.14
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 5.14,
+       "end": 5.239
+      },
+      {
+       "text": "pauses,",
+       "emphasis": false,
+       "start": 5.239,
+       "end": 5.992
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 6.219,
+       "end": 6.489
+      },
+      {
+       "text": "adds",
+       "emphasis": false,
+       "start": 6.702,
+       "end": 6.986
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 6.986,
+       "end": 7.072
+      },
+      {
+       "text": "captions.",
+       "emphasis": true,
+       "start": 7.072,
+       "end": 7.896
+      }
+     ]
+    },
+    {
+     "id": "b4",
+     "from": 5200,
+     "durationInFrames": 301,
+     "speechFrames": 291,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Then",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.073
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 0.073,
+       "end": 0.144
+      },
+      {
+       "text": "slices",
+       "emphasis": true,
+       "start": 0.144,
+       "end": 0.854
+      },
+      {
+       "text": "that",
+       "emphasis": false,
+       "start": 0.854,
+       "end": 1.096
+      },
+      {
+       "text": "one",
+       "emphasis": false,
+       "start": 1.11,
+       "end": 1.479
+      },
+      {
+       "text": "video",
+       "emphasis": false,
+       "start": 1.479,
+       "end": 2.104
+      },
+      {
+       "text": "into",
+       "emphasis": false,
+       "start": 2.119,
+       "end": 2.275
+      },
+      {
+       "text": "shorts,",
+       "emphasis": false,
+       "start": 2.289,
+       "end": 3.099
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 3.624,
+       "end": 3.709
+      },
+      {
+       "text": "carousel,",
+       "emphasis": false,
+       "start": 3.724,
+       "end": 4.59
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 4.903,
+       "end": 4.931
+      },
+      {
+       "text": "newsletter,",
+       "emphasis": false,
+       "start": 4.945,
+       "end": 5.755
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 6.153,
+       "end": 6.238
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 6.238,
+       "end": 6.28
+      },
+      {
+       "text": "thread.",
+       "emphasis": false,
+       "start": 6.28,
+       "end": 6.92
+      },
+      {
+       "text": "One",
+       "emphasis": false,
+       "start": 7.374,
+       "end": 7.502
+      },
+      {
+       "text": "idea",
+       "emphasis": false,
+       "start": 7.502,
+       "end": 7.957
+      },
+      {
+       "text": "in.",
+       "emphasis": true,
+       "start": 7.957,
+       "end": 8.226
+      },
+      {
+       "text": "Ten",
+       "emphasis": false,
+       "start": 8.681,
+       "end": 8.88
+      },
+      {
+       "text": "posts",
+       "emphasis": false,
+       "start": 8.88,
+       "end": 9.32
+      },
+      {
+       "text": "out.",
+       "emphasis": true,
+       "start": 9.334,
+       "end": 9.618
+      }
+     ]
+    },
+    {
+     "id": "b5",
+     "from": 5501,
+     "durationInFrames": 223,
+     "speechFrames": 212,
+     "estimated": false,
+     "words": [
+      {
+       "text": "It",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.045
+      },
+      {
+       "text": "isn't",
+       "emphasis": false,
+       "start": 0.045,
+       "end": 0.258
+      },
+      {
+       "text": "hands-free.",
+       "emphasis": false,
+       "start": 0.258,
+       "end": 1.096
+      },
+      {
+       "text": "More",
+       "emphasis": false,
+       "start": 1.55,
+       "end": 1.692
+      },
+      {
+       "text": "than",
+       "emphasis": false,
+       "start": 1.692,
+       "end": 1.792
+      },
+      {
+       "text": "half",
+       "emphasis": true,
+       "start": 1.792,
+       "end": 2.133
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 2.147,
+       "end": 2.218
+      },
+      {
+       "text": "creators",
+       "emphasis": false,
+       "start": 2.232,
+       "end": 2.815
+      },
+      {
+       "text": "say",
+       "emphasis": false,
+       "start": 3.013,
+       "end": 3.383
+      },
+      {
+       "text": "what",
+       "emphasis": false,
+       "start": 3.596,
+       "end": 3.752
+      },
+      {
+       "text": "comes",
+       "emphasis": false,
+       "start": 3.752,
+       "end": 4.065
+      },
+      {
+       "text": "out",
+       "emphasis": false,
+       "start": 4.065,
+       "end": 4.221
+      },
+      {
+       "text": "still",
+       "emphasis": false,
+       "start": 4.221,
+       "end": 4.59
+      },
+      {
+       "text": "needs",
+       "emphasis": false,
+       "start": 4.59,
+       "end": 4.959
+      },
+      {
+       "text": "real",
+       "emphasis": false,
+       "start": 4.974,
+       "end": 5.315
+      },
+      {
+       "text": "editing.",
+       "emphasis": true,
+       "start": 5.315,
+       "end": 5.726
+      },
+      {
+       "text": "But",
+       "emphasis": false,
+       "start": 6.209,
+       "end": 6.266
+      },
+      {
+       "text": "it's",
+       "emphasis": false,
+       "start": 6.266,
+       "end": 6.394
+      },
+      {
+       "text": "fast.",
+       "emphasis": true,
+       "start": 6.394,
+       "end": 7.047
+      }
+     ]
+    },
+    {
+     "id": "b6",
+     "from": 5724,
+     "durationInFrames": 457,
+     "speechFrames": 446,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Next,",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.485
+      },
+      {
+       "text": "every",
+       "emphasis": false,
+       "start": 0.783,
+       "end": 1.025
+      },
+      {
+       "text": "post",
+       "emphasis": false,
+       "start": 1.025,
+       "end": 1.451
+      },
+      {
+       "text": "has",
+       "emphasis": false,
+       "start": 1.465,
+       "end": 1.692
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 1.692,
+       "end": 1.792
+      },
+      {
+       "text": "audition.",
+       "emphasis": true,
+       "start": 1.792,
+       "end": 2.403
+      },
+      {
+       "text": "Instagram",
+       "emphasis": false,
+       "start": 2.857,
+       "end": 3.454
+      },
+      {
+       "text": "shows",
+       "emphasis": false,
+       "start": 3.454,
+       "end": 3.752
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 3.752,
+       "end": 3.78
+      },
+      {
+       "text": "new",
+       "emphasis": false,
+       "start": 3.78,
+       "end": 4.093
+      },
+      {
+       "text": "reel",
+       "emphasis": false,
+       "start": 4.093,
+       "end": 4.59
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 4.604,
+       "end": 4.775
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 4.775,
+       "end": 4.846
+      },
+      {
+       "text": "small",
+       "emphasis": true,
+       "start": 4.846,
+       "end": 5.243
+      },
+      {
+       "text": "crowd",
+       "emphasis": false,
+       "start": 5.258,
+       "end": 5.627
+      },
+      {
+       "text": "first.",
+       "emphasis": false,
+       "start": 5.627,
+       "end": 6.238
+      },
+      {
+       "text": "If",
+       "emphasis": false,
+       "start": 6.692,
+       "end": 6.792
+      },
+      {
+       "text": "they",
+       "emphasis": false,
+       "start": 6.806,
+       "end": 6.905
+      },
+      {
+       "text": "stop",
+       "emphasis": false,
+       "start": 6.92,
+       "end": 7.317
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 7.332,
+       "end": 7.445
+      },
+      {
+       "text": "watch,",
+       "emphasis": false,
+       "start": 7.459,
+       "end": 7.999
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 8.44,
+       "end": 8.539
+      },
+      {
+       "text": "moves",
+       "emphasis": false,
+       "start": 8.539,
+       "end": 8.922
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 8.922,
+       "end": 9.036
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 9.036,
+       "end": 9.15
+      },
+      {
+       "text": "bigger",
+       "emphasis": true,
+       "start": 9.164,
+       "end": 9.476
+      },
+      {
+       "text": "crowd.",
+       "emphasis": false,
+       "start": 9.491,
+       "end": 10.045
+      },
+      {
+       "text": "Then",
+       "emphasis": false,
+       "start": 10.513,
+       "end": 10.613
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 10.613,
+       "end": 10.684
+      },
+      {
+       "text": "bigger",
+       "emphasis": true,
+       "start": 10.684,
+       "end": 11.025
+      },
+      {
+       "text": "one.",
+       "emphasis": false,
+       "start": 11.025,
+       "end": 11.351
+      },
+      {
+       "text": "If",
+       "emphasis": false,
+       "start": 11.806,
+       "end": 11.948
+      },
+      {
+       "text": "they",
+       "emphasis": false,
+       "start": 11.948,
+       "end": 12.076
+      },
+      {
+       "text": "don't,",
+       "emphasis": false,
+       "start": 12.076,
+       "end": 12.601
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 13.028,
+       "end": 13.141
+      },
+      {
+       "text": "quietly",
+       "emphasis": false,
+       "start": 13.141,
+       "end": 13.795
+      },
+      {
+       "text": "disappears.",
+       "emphasis": true,
+       "start": 13.795,
+       "end": 14.832
+      }
+     ]
+    },
+    {
+     "id": "b7",
+     "from": 6181,
+     "durationInFrames": 201,
+     "speechFrames": 182,
+     "estimated": false,
+     "words": [
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.04
+      },
+      {
+       "text": "here's",
+       "emphasis": false,
+       "start": 0.04,
+       "end": 0.31
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.31,
+       "end": 0.41
+      },
+      {
+       "text": "part",
+       "emphasis": false,
+       "start": 0.41,
+       "end": 0.807
+      },
+      {
+       "text": "most",
+       "emphasis": false,
+       "start": 1.035,
+       "end": 1.39
+      },
+      {
+       "text": "people",
+       "emphasis": false,
+       "start": 1.39,
+       "end": 1.731
+      },
+      {
+       "text": "miss.",
+       "emphasis": false,
+       "start": 1.745,
+       "end": 2.299
+      },
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 2.768,
+       "end": 3.066
+      },
+      {
+       "text": "doesn't",
+       "emphasis": false,
+       "start": 3.08,
+       "end": 3.435
+      },
+      {
+       "text": "buy",
+       "emphasis": false,
+       "start": 3.435,
+       "end": 3.549
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 3.549,
+       "end": 3.748
+      },
+      {
+       "text": "attention.",
+       "emphasis": true,
+       "start": 3.762,
+       "end": 4.33
+      },
+      {
+       "text": "It",
+       "emphasis": false,
+       "start": 4.799,
+       "end": 4.87
+      },
+      {
+       "text": "buys",
+       "emphasis": false,
+       "start": 4.87,
+       "end": 5.154
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 5.168,
+       "end": 5.282
+      },
+      {
+       "text": "attempts.",
+       "emphasis": true,
+       "start": 5.282,
+       "end": 5.978
+      }
+     ]
+    },
+    {
+     "id": "b8",
+     "from": 6382,
+     "durationInFrames": 284,
+     "speechFrames": 273,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Post",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.242
+      },
+      {
+       "text": "once",
+       "emphasis": false,
+       "start": 0.242,
+       "end": 0.412
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 0.412,
+       "end": 0.483
+      },
+      {
+       "text": "week,",
+       "emphasis": false,
+       "start": 0.483,
+       "end": 0.981
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 1.321,
+       "end": 1.407
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 1.421,
+       "end": 1.535
+      },
+      {
+       "text": "get",
+       "emphasis": false,
+       "start": 1.549,
+       "end": 1.719
+      },
+      {
+       "text": "about",
+       "emphasis": false,
+       "start": 1.719,
+       "end": 2.003
+      },
+      {
+       "text": "4",
+       "emphasis": true,
+       "start": 2.018,
+       "end": 2.358
+      },
+      {
+       "text": "auditions",
+       "emphasis": false,
+       "start": 2.358,
+       "end": 2.77
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 2.77,
+       "end": 2.799
+      },
+      {
+       "text": "month.",
+       "emphasis": false,
+       "start": 2.799,
+       "end": 3.339
+      },
+      {
+       "text": "Run",
+       "emphasis": false,
+       "start": 3.779,
+       "end": 4.12
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 4.12,
+       "end": 4.191
+      },
+      {
+       "text": "machine,",
+       "emphasis": false,
+       "start": 4.191,
+       "end": 4.787
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 5.313,
+       "end": 5.398
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 5.398,
+       "end": 5.483
+      },
+      {
+       "text": "could",
+       "emphasis": false,
+       "start": 5.498,
+       "end": 5.597
+      },
+      {
+       "text": "get",
+       "emphasis": false,
+       "start": 5.611,
+       "end": 5.711
+      },
+      {
+       "text": "100.",
+       "emphasis": true,
+       "start": 5.725,
+       "end": 6.265
+      },
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 6.733,
+       "end": 6.861
+      },
+      {
+       "text": "every",
+       "emphasis": false,
+       "start": 6.861,
+       "end": 7.089
+      },
+      {
+       "text": "one",
+       "emphasis": false,
+       "start": 7.089,
+       "end": 7.231
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 7.245,
+       "end": 7.302
+      },
+      {
+       "text": "them",
+       "emphasis": false,
+       "start": 7.302,
+       "end": 7.529
+      },
+      {
+       "text": "teaches",
+       "emphasis": false,
+       "start": 7.643,
+       "end": 8.097
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 8.097,
+       "end": 8.211
+      },
+      {
+       "text": "what",
+       "emphasis": false,
+       "start": 8.211,
+       "end": 8.381
+      },
+      {
+       "text": "works.",
+       "emphasis": true,
+       "start": 8.381,
+       "end": 9.02
+      }
+     ]
+    },
+    {
+     "id": "b9",
+     "from": 6666,
+     "durationInFrames": 145,
+     "speechFrames": 134,
+     "estimated": false,
+     "words": [
+      {
+       "text": "That's",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.116
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 0.116,
+       "end": 0.172
+      },
+      {
+       "text": "real",
+       "emphasis": false,
+       "start": 0.187,
+       "end": 0.57
+      },
+      {
+       "text": "advantage.",
+       "emphasis": true,
+       "start": 0.57,
+       "end": 1.238
+      },
+      {
+       "text": "Right",
+       "emphasis": false,
+       "start": 1.678,
+       "end": 1.877
+      },
+      {
+       "text": "up",
+       "emphasis": false,
+       "start": 1.877,
+       "end": 2.033
+      },
+      {
+       "text": "until",
+       "emphasis": false,
+       "start": 2.047,
+       "end": 2.303
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 2.303,
+       "end": 2.445
+      },
+      {
+       "text": "competitors",
+       "emphasis": false,
+       "start": 2.459,
+       "end": 3.226
+      },
+      {
+       "text": "buy",
+       "emphasis": false,
+       "start": 3.354,
+       "end": 3.496
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 3.496,
+       "end": 3.596
+      },
+      {
+       "text": "same",
+       "emphasis": true,
+       "start": 3.596,
+       "end": 3.908
+      },
+      {
+       "text": "machine.",
+       "emphasis": false,
+       "start": 3.908,
+       "end": 4.42
+      }
+     ]
+    },
+    {
+     "id": "b10",
+     "from": 6811,
+     "durationInFrames": 373,
+     "speechFrames": 362,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Because",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.3
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.3,
+       "end": 0.414
+      },
+      {
+       "text": "street",
+       "emphasis": false,
+       "start": 0.414,
+       "end": 1.025
+      },
+      {
+       "text": "didn't",
+       "emphasis": false,
+       "start": 1.124,
+       "end": 1.351
+      },
+      {
+       "text": "get",
+       "emphasis": false,
+       "start": 1.351,
+       "end": 1.493
+      },
+      {
+       "text": "any",
+       "emphasis": false,
+       "start": 1.494,
+       "end": 1.636
+      },
+      {
+       "text": "longer.",
+       "emphasis": false,
+       "start": 1.636,
+       "end": 2.289
+      },
+      {
+       "text": "There",
+       "emphasis": false,
+       "start": 2.758,
+       "end": 2.829
+      },
+      {
+       "text": "are",
+       "emphasis": false,
+       "start": 2.829,
+       "end": 2.9
+      },
+      {
+       "text": "still",
+       "emphasis": false,
+       "start": 2.9,
+       "end": 3.17
+      },
+      {
+       "text": "only",
+       "emphasis": false,
+       "start": 3.17,
+       "end": 3.397
+      },
+      {
+       "text": "24",
+       "emphasis": true,
+       "start": 3.397,
+       "end": 4.008
+      },
+      {
+       "text": "hours",
+       "emphasis": true,
+       "start": 4.008,
+       "end": 4.42
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 4.42,
+       "end": 4.491
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 4.491,
+       "end": 4.547
+      },
+      {
+       "text": "day.",
+       "emphasis": false,
+       "start": 4.548,
+       "end": 4.974
+      },
+      {
+       "text": "So",
+       "emphasis": false,
+       "start": 5.4,
+       "end": 5.528
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 5.528,
+       "end": 5.627
+      },
+      {
+       "text": "posts",
+       "emphasis": false,
+       "start": 5.627,
+       "end": 6.124
+      },
+      {
+       "text": "multiply,",
+       "emphasis": true,
+       "start": 6.138,
+       "end": 7.19
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 7.715,
+       "end": 7.843
+      },
+      {
+       "text": "attention",
+       "emphasis": false,
+       "start": 7.843,
+       "end": 8.482
+      },
+      {
+       "text": "doesn't,",
+       "emphasis": true,
+       "start": 8.482,
+       "end": 8.979
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 9.462,
+       "end": 9.647
+      },
+      {
+       "text": "each",
+       "emphasis": false,
+       "start": 9.803,
+       "end": 10.03
+      },
+      {
+       "text": "post",
+       "emphasis": false,
+       "start": 10.03,
+       "end": 10.57
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 10.655,
+       "end": 10.755
+      },
+      {
+       "text": "worth",
+       "emphasis": false,
+       "start": 10.755,
+       "end": 11.053
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 11.053,
+       "end": 11.082
+      },
+      {
+       "text": "little",
+       "emphasis": false,
+       "start": 11.096,
+       "end": 11.394
+      },
+      {
+       "text": "less.",
+       "emphasis": false,
+       "start": 11.394,
+       "end": 12.005
+      }
+     ]
+    },
+    {
+     "id": "b11",
+     "from": 7184,
+     "durationInFrames": 265,
+     "speechFrames": 250,
+     "estimated": false,
+     "words": [
+      {
+       "text": "In",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.168
+      },
+      {
+       "text": "Through",
+       "emphasis": false,
+       "start": 0.182,
+       "end": 0.452
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.452,
+       "end": 0.552
+      },
+      {
+       "text": "Looking-Glass,",
+       "emphasis": false,
+       "start": 0.552,
+       "end": 1.532
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 1.745,
+       "end": 1.859
+      },
+      {
+       "text": "Red",
+       "emphasis": true,
+       "start": 1.873,
+       "end": 2.143
+      },
+      {
+       "text": "Queen",
+       "emphasis": true,
+       "start": 2.143,
+       "end": 2.64
+      },
+      {
+       "text": "tells",
+       "emphasis": false,
+       "start": 2.654,
+       "end": 3.066
+      },
+      {
+       "text": "Alice:",
+       "emphasis": false,
+       "start": 3.08,
+       "end": 3.762
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 4.217,
+       "end": 4.302
+      },
+      {
+       "text": "takes",
+       "emphasis": false,
+       "start": 4.302,
+       "end": 4.614
+      },
+      {
+       "text": "all",
+       "emphasis": false,
+       "start": 4.742,
+       "end": 5.026
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 5.026,
+       "end": 5.14
+      },
+      {
+       "text": "running",
+       "emphasis": true,
+       "start": 5.154,
+       "end": 5.438
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 5.438,
+       "end": 5.566
+      },
+      {
+       "text": "can",
+       "emphasis": false,
+       "start": 5.566,
+       "end": 5.722
+      },
+      {
+       "text": "do,",
+       "emphasis": false,
+       "start": 5.722,
+       "end": 6.219
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 6.702,
+       "end": 6.802
+      },
+      {
+       "text": "keep",
+       "emphasis": false,
+       "start": 6.816,
+       "end": 7.1
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 7.114,
+       "end": 7.171
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 7.171,
+       "end": 7.242
+      },
+      {
+       "text": "same",
+       "emphasis": true,
+       "start": 7.256,
+       "end": 7.583
+      },
+      {
+       "text": "place.",
+       "emphasis": true,
+       "start": 7.583,
+       "end": 8.279
+      }
+     ]
+    },
+    {
+     "id": "b12",
+     "from": 7449,
+     "durationInFrames": 201,
+     "speechFrames": 193,
+     "estimated": false,
+     "words": [
+      {
+       "text": "That's",
+       "emphasis": true,
+       "start": 0,
+       "end": 0.134
+      },
+      {
+       "text": "why",
+       "emphasis": false,
+       "start": 0.134,
+       "end": 0.305
+      },
+      {
+       "text": "everyone",
+       "emphasis": false,
+       "start": 0.305,
+       "end": 0.674
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 0.688,
+       "end": 0.802
+      },
+      {
+       "text": "running.",
+       "emphasis": false,
+       "start": 0.816,
+       "end": 1.214
+      },
+      {
+       "text": "They",
+       "emphasis": false,
+       "start": 1.668,
+       "end": 1.796
+      },
+      {
+       "text": "aren't",
+       "emphasis": false,
+       "start": 1.81,
+       "end": 2.023
+      },
+      {
+       "text": "all",
+       "emphasis": false,
+       "start": 2.023,
+       "end": 2.293
+      },
+      {
+       "text": "winning.",
+       "emphasis": false,
+       "start": 2.293,
+       "end": 2.648
+      },
+      {
+       "text": "They",
+       "emphasis": false,
+       "start": 3.117,
+       "end": 3.174
+      },
+      {
+       "text": "just",
+       "emphasis": false,
+       "start": 3.188,
+       "end": 3.344
+      },
+      {
+       "text": "can't",
+       "emphasis": false,
+       "start": 3.344,
+       "end": 3.572
+      },
+      {
+       "text": "afford",
+       "emphasis": false,
+       "start": 3.572,
+       "end": 3.912
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 3.913,
+       "end": 3.955
+      },
+      {
+       "text": "stop",
+       "emphasis": true,
+       "start": 3.955,
+       "end": 4.481
+      },
+      {
+       "text": "while",
+       "emphasis": false,
+       "start": 4.665,
+       "end": 4.949
+      },
+      {
+       "text": "everyone",
+       "emphasis": false,
+       "start": 5.12,
+       "end": 5.489
+      },
+      {
+       "text": "else",
+       "emphasis": false,
+       "start": 5.503,
+       "end": 5.702
+      },
+      {
+       "text": "speeds",
+       "emphasis": true,
+       "start": 5.716,
+       "end": 6.143
+      },
+      {
+       "text": "up.",
+       "emphasis": true,
+       "start": 6.143,
+       "end": 6.412
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trap",
+   "from": 7650,
+   "durationInFrames": 2700,
+   "audio": {
+    "src": "audio/vo/05-trap.mp3",
+    "from": 7703,
+    "durationInSeconds": 87.936
+   },
+   "beats": [
+    {
+     "id": "c1",
+     "from": 7703,
+     "durationInFrames": 191,
+     "speechFrames": 176,
+     "estimated": false,
+     "words": [
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.057
+      },
+      {
+       "text": "that",
+       "emphasis": false,
+       "start": 0.07,
+       "end": 0.245
+      },
+      {
+       "text": "sets",
+       "emphasis": false,
+       "start": 0.245,
+       "end": 0.595
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.608,
+       "end": 0.682
+      },
+      {
+       "text": "trap.",
+       "emphasis": true,
+       "start": 0.682,
+       "end": 1.132
+      },
+      {
+       "text": "The",
+       "emphasis": false,
+       "start": 1.533,
+       "end": 1.62
+      },
+      {
+       "text": "biggest",
+       "emphasis": false,
+       "start": 1.632,
+       "end": 2.02
+      },
+      {
+       "text": "myth",
+       "emphasis": true,
+       "start": 2.02,
+       "end": 2.245
+      },
+      {
+       "text": "on",
+       "emphasis": false,
+       "start": 2.245,
+       "end": 2.37
+      },
+      {
+       "text": "this",
+       "emphasis": false,
+       "start": 2.37,
+       "end": 2.52
+      },
+      {
+       "text": "street",
+       "emphasis": false,
+       "start": 2.533,
+       "end": 2.933
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 3.27,
+       "end": 3.357
+      },
+      {
+       "text": "that",
+       "emphasis": false,
+       "start": 3.357,
+       "end": 3.458
+      },
+      {
+       "text": "whoever",
+       "emphasis": false,
+       "start": 3.458,
+       "end": 3.845
+      },
+      {
+       "text": "posts",
+       "emphasis": false,
+       "start": 3.845,
+       "end": 4.208
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 4.208,
+       "end": 4.283
+      },
+      {
+       "text": "most,",
+       "emphasis": true,
+       "start": 4.295,
+       "end": 4.832
+      },
+      {
+       "text": "wins.",
+       "emphasis": true,
+       "start": 5.157,
+       "end": 5.795
+      }
+     ]
+    },
+    {
+     "id": "c2",
+     "from": 7894,
+     "durationInFrames": 272,
+     "speechFrames": 257,
+     "estimated": false,
+     "words": [
+      {
+       "text": "In",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.062
+      },
+      {
+       "text": "one",
+       "emphasis": false,
+       "start": 0.075,
+       "end": 0.2
+      },
+      {
+       "text": "experiment,",
+       "emphasis": false,
+       "start": 0.2,
+       "end": 0.775
+      },
+      {
+       "text": "researchers",
+       "emphasis": false,
+       "start": 1.05,
+       "end": 1.675
+      },
+      {
+       "text": "gave",
+       "emphasis": false,
+       "start": 1.688,
+       "end": 1.975
+      },
+      {
+       "text": "writers",
+       "emphasis": false,
+       "start": 1.987,
+       "end": 2.4
+      },
+      {
+       "text": "story",
+       "emphasis": false,
+       "start": 2.4,
+       "end": 2.8
+      },
+      {
+       "text": "ideas",
+       "emphasis": false,
+       "start": 2.8,
+       "end": 3.35
+      },
+      {
+       "text": "from",
+       "emphasis": false,
+       "start": 3.362,
+       "end": 3.537
+      },
+      {
+       "text": "AI.",
+       "emphasis": false,
+       "start": 3.55,
+       "end": 4.138
+      },
+      {
+       "text": "One",
+       "emphasis": false,
+       "start": 4.538,
+       "end": 4.65
+      },
+      {
+       "text": "by",
+       "emphasis": false,
+       "start": 4.65,
+       "end": 4.775
+      },
+      {
+       "text": "one,",
+       "emphasis": false,
+       "start": 4.775,
+       "end": 5.138
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 5.4,
+       "end": 5.475
+      },
+      {
+       "text": "stories",
+       "emphasis": false,
+       "start": 5.475,
+       "end": 5.825
+      },
+      {
+       "text": "got",
+       "emphasis": false,
+       "start": 5.838,
+       "end": 5.988
+      },
+      {
+       "text": "better.",
+       "emphasis": true,
+       "start": 6,
+       "end": 6.412
+      },
+      {
+       "text": "Side",
+       "emphasis": false,
+       "start": 6.8,
+       "end": 7.038
+      },
+      {
+       "text": "by",
+       "emphasis": false,
+       "start": 7.05,
+       "end": 7.188
+      },
+      {
+       "text": "side,",
+       "emphasis": false,
+       "start": 7.2,
+       "end": 7.65
+      },
+      {
+       "text": "they",
+       "emphasis": false,
+       "start": 7.663,
+       "end": 7.75
+      },
+      {
+       "text": "got",
+       "emphasis": false,
+       "start": 7.75,
+       "end": 7.912
+      },
+      {
+       "text": "more",
+       "emphasis": false,
+       "start": 7.912,
+       "end": 8.162
+      },
+      {
+       "text": "alike.",
+       "emphasis": true,
+       "start": 8.162,
+       "end": 8.556
+      }
+     ]
+    },
+    {
+     "id": "c3",
+     "from": 8166,
+     "durationInFrames": 124,
+     "speechFrames": 109,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Now",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.318
+      },
+      {
+       "text": "run",
+       "emphasis": false,
+       "start": 0.517,
+       "end": 0.867
+      },
+      {
+       "text": "that",
+       "emphasis": false,
+       "start": 0.955,
+       "end": 1.067
+      },
+      {
+       "text": "experiment",
+       "emphasis": false,
+       "start": 1.067,
+       "end": 1.755
+      },
+      {
+       "text": "on",
+       "emphasis": false,
+       "start": 1.805,
+       "end": 1.893
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 1.893,
+       "end": 1.942
+      },
+      {
+       "text": "whole",
+       "emphasis": false,
+       "start": 1.942,
+       "end": 2.242
+      },
+      {
+       "text": "internet,",
+       "emphasis": true,
+       "start": 2.242,
+       "end": 2.692
+      },
+      {
+       "text": "every",
+       "emphasis": false,
+       "start": 2.867,
+       "end": 3.117
+      },
+      {
+       "text": "day.",
+       "emphasis": false,
+       "start": 3.117,
+       "end": 3.542
+      }
+     ]
+    },
+    {
+     "id": "c4",
+     "from": 8290,
+     "durationInFrames": 250,
+     "speechFrames": 235,
+     "estimated": false,
+     "words": [
+      {
+       "text": "When",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.043
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.043,
+       "end": 0.105
+      },
+      {
+       "text": "video",
+       "emphasis": false,
+       "start": 0.117,
+       "end": 0.48
+      },
+      {
+       "text": "company",
+       "emphasis": false,
+       "start": 0.493,
+       "end": 0.88
+      },
+      {
+       "text": "Kapwing",
+       "emphasis": false,
+       "start": 0.88,
+       "end": 1.48
+      },
+      {
+       "text": "opened",
+       "emphasis": false,
+       "start": 1.493,
+       "end": 1.855
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 1.992,
+       "end": 2.042
+      },
+      {
+       "text": "brand-new",
+       "emphasis": false,
+       "start": 2.055,
+       "end": 2.767
+      },
+      {
+       "text": "TikTok",
+       "emphasis": false,
+       "start": 2.83,
+       "end": 3.405
+      },
+      {
+       "text": "account,",
+       "emphasis": false,
+       "start": 3.417,
+       "end": 3.842
+      },
+      {
+       "text": "294",
+       "emphasis": true,
+       "start": 4.117,
+       "end": 5.13
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 5.13,
+       "end": 5.167
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 5.18,
+       "end": 5.23
+      },
+      {
+       "text": "first",
+       "emphasis": false,
+       "start": 5.23,
+       "end": 5.617
+      },
+      {
+       "text": "500",
+       "emphasis": true,
+       "start": 5.63,
+       "end": 6.093
+      },
+      {
+       "text": "videos",
+       "emphasis": false,
+       "start": 6.093,
+       "end": 6.567
+      },
+      {
+       "text": "were",
+       "emphasis": false,
+       "start": 6.58,
+       "end": 6.755
+      },
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 6.867,
+       "end": 7.268
+      },
+      {
+       "text": "slop.",
+       "emphasis": true,
+       "start": 7.268,
+       "end": 7.828
+      }
+     ]
+    },
+    {
+     "id": "c5",
+     "from": 8540,
+     "durationInFrames": 264,
+     "speechFrames": 249,
+     "estimated": false,
+     "words": [
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.03
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.03,
+       "end": 0.105
+      },
+      {
+       "text": "flood",
+       "emphasis": false,
+       "start": 0.117,
+       "end": 0.555
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 0.68,
+       "end": 0.955
+      },
+      {
+       "text": "only",
+       "emphasis": false,
+       "start": 0.967,
+       "end": 1.217
+      },
+      {
+       "text": "getting",
+       "emphasis": false,
+       "start": 1.217,
+       "end": 1.442
+      },
+      {
+       "text": "started.",
+       "emphasis": false,
+       "start": 1.455,
+       "end": 1.917
+      },
+      {
+       "text": "Mark",
+       "emphasis": false,
+       "start": 2.292,
+       "end": 2.518
+      },
+      {
+       "text": "Zuckerberg",
+       "emphasis": false,
+       "start": 2.518,
+       "end": 3.055
+      },
+      {
+       "text": "has",
+       "emphasis": false,
+       "start": 3.055,
+       "end": 3.18
+      },
+      {
+       "text": "told",
+       "emphasis": false,
+       "start": 3.192,
+       "end": 3.467
+      },
+      {
+       "text": "investors",
+       "emphasis": false,
+       "start": 3.467,
+       "end": 4.093
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 4.305,
+       "end": 4.442
+      },
+      {
+       "text": "expect",
+       "emphasis": false,
+       "start": 4.455,
+       "end": 4.88
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 4.893,
+       "end": 4.93
+      },
+      {
+       "text": "nearly",
+       "emphasis": false,
+       "start": 4.93,
+       "end": 5.542
+      },
+      {
+       "text": "infinite",
+       "emphasis": true,
+       "start": 5.617,
+       "end": 6.08
+      },
+      {
+       "text": "universe",
+       "emphasis": true,
+       "start": 6.08,
+       "end": 6.78
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 6.893,
+       "end": 7.018
+      },
+      {
+       "text": "personalized",
+       "emphasis": false,
+       "start": 7.03,
+       "end": 7.768
+      },
+      {
+       "text": "content.",
+       "emphasis": false,
+       "start": 7.768,
+       "end": 8.294
+      }
+     ]
+    },
+    {
+     "id": "c6",
+     "from": 8804,
+     "durationInFrames": 238,
+     "speechFrames": 223,
+     "estimated": false,
+     "words": [
+      {
+       "text": "People",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.18
+      },
+      {
+       "text": "have",
+       "emphasis": false,
+       "start": 0.18,
+       "end": 0.355
+      },
+      {
+       "text": "noticed.",
+       "emphasis": true,
+       "start": 0.355,
+       "end": 1.042
+      },
+      {
+       "text": "Half",
+       "emphasis": false,
+       "start": 1.467,
+       "end": 1.68
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 1.68,
+       "end": 1.768
+      },
+      {
+       "text": "Gen",
+       "emphasis": false,
+       "start": 1.78,
+       "end": 2.03
+      },
+      {
+       "text": "Z",
+       "emphasis": false,
+       "start": 2.03,
+       "end": 2.23
+      },
+      {
+       "text": "say",
+       "emphasis": false,
+       "start": 2.242,
+       "end": 2.667
+      },
+      {
+       "text": "they've",
+       "emphasis": false,
+       "start": 2.68,
+       "end": 2.905
+      },
+      {
+       "text": "blocked,",
+       "emphasis": true,
+       "start": 2.917,
+       "end": 3.48
+      },
+      {
+       "text": "muted,",
+       "emphasis": true,
+       "start": 3.867,
+       "end": 4.342
+      },
+      {
+       "text": "or",
+       "emphasis": false,
+       "start": 4.63,
+       "end": 4.855
+      },
+      {
+       "text": "unfollowed",
+       "emphasis": true,
+       "start": 4.942,
+       "end": 5.555
+      },
+      {
+       "text": "an",
+       "emphasis": false,
+       "start": 5.567,
+       "end": 5.617
+      },
+      {
+       "text": "account",
+       "emphasis": false,
+       "start": 5.63,
+       "end": 6.067
+      },
+      {
+       "text": "because",
+       "emphasis": false,
+       "start": 6.143,
+       "end": 6.405
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 6.405,
+       "end": 6.48
+      },
+      {
+       "text": "felt",
+       "emphasis": false,
+       "start": 6.48,
+       "end": 6.742
+      },
+      {
+       "text": "like",
+       "emphasis": false,
+       "start": 6.742,
+       "end": 6.88
+      },
+      {
+       "text": "slop.",
+       "emphasis": false,
+       "start": 6.893,
+       "end": 7.43
+      }
+     ]
+    },
+    {
+     "id": "c7",
+     "from": 9042,
+     "durationInFrames": 467,
+     "speechFrames": 452,
+     "estimated": false,
+     "words": [
+      {
+       "text": "So",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.085
+      },
+      {
+       "text": "have",
+       "emphasis": false,
+       "start": 0.097,
+       "end": 0.26
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.26,
+       "end": 0.323
+      },
+      {
+       "text": "landlords.",
+       "emphasis": false,
+       "start": 0.335,
+       "end": 1.085
+      },
+      {
+       "text": "YouTube",
+       "emphasis": false,
+       "start": 1.498,
+       "end": 2.11
+      },
+      {
+       "text": "won't",
+       "emphasis": false,
+       "start": 2.46,
+       "end": 2.723
+      },
+      {
+       "text": "pay",
+       "emphasis": false,
+       "start": 2.735,
+       "end": 2.985
+      },
+      {
+       "text": "channels",
+       "emphasis": false,
+       "start": 2.985,
+       "end": 3.522
+      },
+      {
+       "text": "whose",
+       "emphasis": false,
+       "start": 3.535,
+       "end": 3.722
+      },
+      {
+       "text": "videos",
+       "emphasis": false,
+       "start": 3.735,
+       "end": 4.46
+      },
+      {
+       "text": "feel",
+       "emphasis": false,
+       "start": 4.56,
+       "end": 5.085
+      },
+      {
+       "text": "interchangeable.",
+       "emphasis": true,
+       "start": 5.185,
+       "end": 5.998
+      },
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 6.41,
+       "end": 6.473
+      },
+      {
+       "text": "by",
+       "emphasis": false,
+       "start": 6.485,
+       "end": 6.673
+      },
+      {
+       "text": "early",
+       "emphasis": false,
+       "start": 6.685,
+       "end": 6.973
+      },
+      {
+       "text": "2026,",
+       "emphasis": false,
+       "start": 6.973,
+       "end": 8.01
+      },
+      {
+       "text": "16",
+       "emphasis": true,
+       "start": 8.247,
+       "end": 8.897
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 8.897,
+       "end": 8.947
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 8.947,
+       "end": 8.998
+      },
+      {
+       "text": "100",
+       "emphasis": false,
+       "start": 8.997,
+       "end": 9.51
+      },
+      {
+       "text": "biggest",
+       "emphasis": false,
+       "start": 9.572,
+       "end": 9.86
+      },
+      {
+       "text": "slop",
+       "emphasis": false,
+       "start": 9.86,
+       "end": 10.172
+      },
+      {
+       "text": "channels",
+       "emphasis": false,
+       "start": 10.185,
+       "end": 10.56
+      },
+      {
+       "text": "had",
+       "emphasis": false,
+       "start": 10.56,
+       "end": 10.66
+      },
+      {
+       "text": "been",
+       "emphasis": false,
+       "start": 10.66,
+       "end": 10.773
+      },
+      {
+       "text": "deleted",
+       "emphasis": false,
+       "start": 10.785,
+       "end": 11.36
+      },
+      {
+       "text": "or",
+       "emphasis": false,
+       "start": 11.447,
+       "end": 11.61
+      },
+      {
+       "text": "wiped.",
+       "emphasis": false,
+       "start": 11.61,
+       "end": 12.197
+      },
+      {
+       "text": "35",
+       "emphasis": true,
+       "start": 12.66,
+       "end": 13.297
+      },
+      {
+       "text": "million",
+       "emphasis": true,
+       "start": 13.297,
+       "end": 13.822
+      },
+      {
+       "text": "subscribers,",
+       "emphasis": false,
+       "start": 13.822,
+       "end": 14.61
+      },
+      {
+       "text": "gone.",
+       "emphasis": true,
+       "start": 14.622,
+       "end": 14.972
+      }
+     ]
+    },
+    {
+     "id": "c8",
+     "from": 9509,
+     "durationInFrames": 239,
+     "speechFrames": 224,
+     "estimated": false,
+     "words": [
+      {
+       "text": "But",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.075
+      },
+      {
+       "text": "look",
+       "emphasis": false,
+       "start": 0.075,
+       "end": 0.188
+      },
+      {
+       "text": "at",
+       "emphasis": false,
+       "start": 0.188,
+       "end": 0.25
+      },
+      {
+       "text": "what's",
+       "emphasis": false,
+       "start": 0.25,
+       "end": 0.388
+      },
+      {
+       "text": "being",
+       "emphasis": false,
+       "start": 0.387,
+       "end": 0.612
+      },
+      {
+       "text": "punished",
+       "emphasis": false,
+       "start": 0.612,
+       "end": 0.975
+      },
+      {
+       "text": "here:",
+       "emphasis": false,
+       "start": 0.975,
+       "end": 1.213
+      },
+      {
+       "text": "sameness.",
+       "emphasis": true,
+       "start": 1.65,
+       "end": 2.413
+      },
+      {
+       "text": "You",
+       "emphasis": false,
+       "start": 2.825,
+       "end": 2.888
+      },
+      {
+       "text": "can",
+       "emphasis": false,
+       "start": 2.9,
+       "end": 3
+      },
+      {
+       "text": "use",
+       "emphasis": false,
+       "start": 3,
+       "end": 3.263
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 3.263,
+       "end": 3.363
+      },
+      {
+       "text": "same",
+       "emphasis": false,
+       "start": 3.375,
+       "end": 3.725
+      },
+      {
+       "text": "tools",
+       "emphasis": false,
+       "start": 3.738,
+       "end": 4.287
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 4.412,
+       "end": 4.587
+      },
+      {
+       "text": "never",
+       "emphasis": false,
+       "start": 4.6,
+       "end": 4.875
+      },
+      {
+       "text": "cross",
+       "emphasis": false,
+       "start": 4.887,
+       "end": 5.225
+      },
+      {
+       "text": "that",
+       "emphasis": false,
+       "start": 5.225,
+       "end": 5.425
+      },
+      {
+       "text": "line.",
+       "emphasis": false,
+       "start": 5.438,
+       "end": 5.775
+      },
+      {
+       "text": "Picture",
+       "emphasis": false,
+       "start": 6.188,
+       "end": 6.5
+      },
+      {
+       "text": "two",
+       "emphasis": false,
+       "start": 6.5,
+       "end": 6.763
+      },
+      {
+       "text": "bakers.",
+       "emphasis": true,
+       "start": 6.775,
+       "end": 7.387
+      }
+     ]
+    },
+    {
+     "id": "c9",
+     "from": 9748,
+     "durationInFrames": 217,
+     "speechFrames": 202,
+     "estimated": false,
+     "words": [
+      {
+       "text": "The",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.045
+      },
+      {
+       "text": "first",
+       "emphasis": false,
+       "start": 0.045,
+       "end": 0.382
+      },
+      {
+       "text": "asks",
+       "emphasis": false,
+       "start": 0.395,
+       "end": 0.82
+      },
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 0.945,
+       "end": 1.507
+      },
+      {
+       "text": "for",
+       "emphasis": false,
+       "start": 1.52,
+       "end": 1.695
+      },
+      {
+       "text": "30",
+       "emphasis": true,
+       "start": 1.695,
+       "end": 2.083
+      },
+      {
+       "text": "baking",
+       "emphasis": false,
+       "start": 2.095,
+       "end": 2.445
+      },
+      {
+       "text": "tips,",
+       "emphasis": false,
+       "start": 2.445,
+       "end": 2.958
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 3.195,
+       "end": 3.333
+      },
+      {
+       "text": "posts",
+       "emphasis": false,
+       "start": 3.333,
+       "end": 3.82
+      },
+      {
+       "text": "all",
+       "emphasis": false,
+       "start": 3.895,
+       "end": 4.195
+      },
+      {
+       "text": "30.",
+       "emphasis": true,
+       "start": 4.208,
+       "end": 4.645
+      },
+      {
+       "text": "So",
+       "emphasis": false,
+       "start": 5.058,
+       "end": 5.157
+      },
+      {
+       "text": "does",
+       "emphasis": false,
+       "start": 5.157,
+       "end": 5.345
+      },
+      {
+       "text": "every",
+       "emphasis": false,
+       "start": 5.357,
+       "end": 5.607
+      },
+      {
+       "text": "other",
+       "emphasis": true,
+       "start": 5.607,
+       "end": 5.758
+      },
+      {
+       "text": "bakery",
+       "emphasis": false,
+       "start": 5.758,
+       "end": 6.158
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 6.157,
+       "end": 6.257
+      },
+      {
+       "text": "town.",
+       "emphasis": false,
+       "start": 6.258,
+       "end": 6.67
+      }
+     ]
+    },
+    {
+     "id": "c10",
+     "from": 9965,
+     "durationInFrames": 244,
+     "speechFrames": 229,
+     "estimated": false,
+     "words": [
+      {
+       "text": "The",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.033
+      },
+      {
+       "text": "second",
+       "emphasis": false,
+       "start": 0.045,
+       "end": 0.407
+      },
+      {
+       "text": "films",
+       "emphasis": false,
+       "start": 0.407,
+       "end": 0.757
+      },
+      {
+       "text": "her",
+       "emphasis": false,
+       "start": 0.757,
+       "end": 0.945
+      },
+      {
+       "text": "own",
+       "emphasis": true,
+       "start": 1.083,
+       "end": 1.333
+      },
+      {
+       "text": "ruined",
+       "emphasis": false,
+       "start": 1.333,
+       "end": 1.645
+      },
+      {
+       "text": "loaf,",
+       "emphasis": false,
+       "start": 1.645,
+       "end": 2.083
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 2.508,
+       "end": 2.545
+      },
+      {
+       "text": "explains",
+       "emphasis": false,
+       "start": 2.545,
+       "end": 3.032
+      },
+      {
+       "text": "what",
+       "emphasis": false,
+       "start": 3.033,
+       "end": 3.145
+      },
+      {
+       "text": "went",
+       "emphasis": false,
+       "start": 3.145,
+       "end": 3.345
+      },
+      {
+       "text": "wrong.",
+       "emphasis": true,
+       "start": 3.357,
+       "end": 3.657
+      },
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 4.07,
+       "end": 4.395
+      },
+      {
+       "text": "handles",
+       "emphasis": false,
+       "start": 4.395,
+       "end": 4.77
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 4.77,
+       "end": 4.845
+      },
+      {
+       "text": "cuts,",
+       "emphasis": false,
+       "start": 4.845,
+       "end": 5.407
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 5.583,
+       "end": 5.683
+      },
+      {
+       "text": "captions,",
+       "emphasis": false,
+       "start": 5.683,
+       "end": 6.42
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 6.67,
+       "end": 6.77
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 6.77,
+       "end": 6.845
+      },
+      {
+       "text": "resizing.",
+       "emphasis": false,
+       "start": 6.857,
+       "end": 7.57
+      }
+     ]
+    },
+    {
+     "id": "c11",
+     "from": 10209,
+     "durationInFrames": 141,
+     "speechFrames": 131,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Same",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.257
+      },
+      {
+       "text": "tools.",
+       "emphasis": false,
+       "start": 0.258,
+       "end": 0.783
+      },
+      {
+       "text": "Same",
+       "emphasis": false,
+       "start": 1.195,
+       "end": 1.46
+      },
+      {
+       "text": "street.",
+       "emphasis": false,
+       "start": 1.46,
+       "end": 1.857
+      },
+      {
+       "text": "But",
+       "emphasis": false,
+       "start": 2.283,
+       "end": 2.358
+      },
+      {
+       "text": "only",
+       "emphasis": false,
+       "start": 2.357,
+       "end": 2.558
+      },
+      {
+       "text": "one",
+       "emphasis": true,
+       "start": 2.558,
+       "end": 2.658
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 2.658,
+       "end": 2.695
+      },
+      {
+       "text": "those",
+       "emphasis": false,
+       "start": 2.708,
+       "end": 2.882
+      },
+      {
+       "text": "windows",
+       "emphasis": false,
+       "start": 2.883,
+       "end": 3.433
+      },
+      {
+       "text": "has",
+       "emphasis": false,
+       "start": 3.433,
+       "end": 3.633
+      },
+      {
+       "text": "somebody",
+       "emphasis": true,
+       "start": 3.633,
+       "end": 4.058
+      },
+      {
+       "text": "in",
+       "emphasis": true,
+       "start": 4.07,
+       "end": 4.158
+      },
+      {
+       "text": "it.",
+       "emphasis": false,
+       "start": 4.157,
+       "end": 4.332
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "from": 10350,
+   "durationInFrames": 1350,
+   "audio": {
+    "src": "audio/vo/06-swap.mp3",
+    "from": 10403,
+    "durationInSeconds": 42.768
+   },
+   "beats": [
+    {
+     "id": "d1",
+     "from": 10403,
+     "durationInFrames": 226,
+     "speechFrames": 218,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Merriam-Webster's",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.943
+      },
+      {
+       "text": "word",
+       "emphasis": false,
+       "start": 0.943,
+       "end": 1.291
+      },
+      {
+       "text": "of",
+       "emphasis": false,
+       "start": 1.291,
+       "end": 1.346
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 1.346,
+       "end": 1.388
+      },
+      {
+       "text": "year",
+       "emphasis": false,
+       "start": 1.402,
+       "end": 1.832
+      },
+      {
+       "text": "for",
+       "emphasis": false,
+       "start": 2.054,
+       "end": 2.193
+      },
+      {
+       "text": "2025",
+       "emphasis": false,
+       "start": 2.193,
+       "end": 3.235
+      },
+      {
+       "text": "was",
+       "emphasis": false,
+       "start": 3.429,
+       "end": 3.582
+      },
+      {
+       "text": "slop.",
+       "emphasis": true,
+       "start": 3.596,
+       "end": 4.221
+      },
+      {
+       "text": "For",
+       "emphasis": false,
+       "start": 4.693,
+       "end": 4.791
+      },
+      {
+       "text": "2026,",
+       "emphasis": false,
+       "start": 4.791,
+       "end": 6.054
+      },
+      {
+       "text": "it's",
+       "emphasis": false,
+       "start": 6.263,
+       "end": 6.457
+      },
+      {
+       "text": "agency.",
+       "emphasis": true,
+       "start": 6.471,
+       "end": 7.207
+      }
+     ]
+    },
+    {
+     "id": "d2",
+     "from": 10629,
+     "durationInFrames": 130,
+     "speechFrames": 122,
+     "estimated": false,
+     "words": [
+      {
+       "text": "So",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.1
+      },
+      {
+       "text": "here's",
+       "emphasis": false,
+       "start": 0.114,
+       "end": 0.35
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.35,
+       "end": 0.489
+      },
+      {
+       "text": "10-second",
+       "emphasis": false,
+       "start": 0.489,
+       "end": 1.169
+      },
+      {
+       "text": "test",
+       "emphasis": false,
+       "start": 1.169,
+       "end": 1.489
+      },
+      {
+       "text": "I",
+       "emphasis": false,
+       "start": 1.503,
+       "end": 1.572
+      },
+      {
+       "text": "promised.",
+       "emphasis": false,
+       "start": 1.586,
+       "end": 2.253
+      },
+      {
+       "text": "Call",
+       "emphasis": false,
+       "start": 2.697,
+       "end": 2.892
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 2.892,
+       "end": 2.961
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 2.975,
+       "end": 3.044
+      },
+      {
+       "text": "swap",
+       "emphasis": true,
+       "start": 3.058,
+       "end": 3.517
+      },
+      {
+       "text": "test.",
+       "emphasis": true,
+       "start": 3.531,
+       "end": 4.062
+      }
+     ]
+    },
+    {
+     "id": "d3",
+     "from": 10759,
+     "durationInFrames": 206,
+     "speechFrames": 199,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Before",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.291
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 0.291,
+       "end": 0.388
+      },
+      {
+       "text": "post,",
+       "emphasis": false,
+       "start": 0.388,
+       "end": 1.041
+      },
+      {
+       "text": "swap",
+       "emphasis": true,
+       "start": 1.332,
+       "end": 1.666
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 1.666,
+       "end": 1.763
+      },
+      {
+       "text": "name",
+       "emphasis": false,
+       "start": 1.777,
+       "end": 1.985
+      },
+      {
+       "text": "for",
+       "emphasis": false,
+       "start": 1.985,
+       "end": 2.124
+      },
+      {
+       "text": "a",
+       "emphasis": false,
+       "start": 2.124,
+       "end": 2.166
+      },
+      {
+       "text": "competitor's.",
+       "emphasis": true,
+       "start": 2.179,
+       "end": 2.971
+      },
+      {
+       "text": "If",
+       "emphasis": false,
+       "start": 3.416,
+       "end": 3.527
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 3.527,
+       "end": 3.61
+      },
+      {
+       "text": "post",
+       "emphasis": false,
+       "start": 3.61,
+       "end": 3.902
+      },
+      {
+       "text": "still",
+       "emphasis": false,
+       "start": 3.916,
+       "end": 4.193
+      },
+      {
+       "text": "works,",
+       "emphasis": true,
+       "start": 4.193,
+       "end": 4.749
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 5.013,
+       "end": 5.096
+      },
+      {
+       "text": "was",
+       "emphasis": false,
+       "start": 5.096,
+       "end": 5.249
+      },
+      {
+       "text": "never",
+       "emphasis": false,
+       "start": 5.249,
+       "end": 5.777
+      },
+      {
+       "text": "really",
+       "emphasis": false,
+       "start": 5.777,
+       "end": 5.999
+      },
+      {
+       "text": "yours.",
+       "emphasis": true,
+       "start": 5.999,
+       "end": 6.568
+      }
+     ]
+    },
+    {
+     "id": "d4",
+     "from": 10965,
+     "durationInFrames": 184,
+     "speechFrames": 177,
+     "estimated": false,
+     "words": [
+      {
+       "text": "If",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.092
+      },
+      {
+       "text": "it",
+       "emphasis": false,
+       "start": 0.092,
+       "end": 0.176
+      },
+      {
+       "text": "falls",
+       "emphasis": false,
+       "start": 0.176,
+       "end": 0.578
+      },
+      {
+       "text": "apart,",
+       "emphasis": true,
+       "start": 0.578,
+       "end": 1.051
+      },
+      {
+       "text": "because",
+       "emphasis": false,
+       "start": 1.314,
+       "end": 1.648
+      },
+      {
+       "text": "it's",
+       "emphasis": false,
+       "start": 1.648,
+       "end": 1.759
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 1.773,
+       "end": 1.912
+      },
+      {
+       "text": "story,",
+       "emphasis": true,
+       "start": 1.912,
+       "end": 2.578
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 2.87,
+       "end": 2.981
+      },
+      {
+       "text": "numbers,",
+       "emphasis": true,
+       "start": 2.981,
+       "end": 3.703
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 3.898,
+       "end": 4.037
+      },
+      {
+       "text": "mistake,",
+       "emphasis": true,
+       "start": 4.037,
+       "end": 4.731
+      },
+      {
+       "text": "then",
+       "emphasis": false,
+       "start": 4.981,
+       "end": 5.245
+      },
+      {
+       "text": "post",
+       "emphasis": true,
+       "start": 5.259,
+       "end": 5.689
+      },
+      {
+       "text": "it.",
+       "emphasis": false,
+       "start": 5.689,
+       "end": 5.868
+      }
+     ]
+    },
+    {
+     "id": "d5",
+     "from": 11149,
+     "durationInFrames": 249,
+     "speechFrames": 242,
+     "estimated": false,
+     "words": [
+      {
+       "text": "So",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.096
+      },
+      {
+       "text": "let",
+       "emphasis": false,
+       "start": 0.11,
+       "end": 0.249
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.249,
+       "end": 0.318
+      },
+      {
+       "text": "machine",
+       "emphasis": true,
+       "start": 0.318,
+       "end": 0.763
+      },
+      {
+       "text": "have",
+       "emphasis": false,
+       "start": 0.763,
+       "end": 0.999
+      },
+      {
+       "text": "everything",
+       "emphasis": false,
+       "start": 1.166,
+       "end": 1.707
+      },
+      {
+       "text": "that",
+       "emphasis": false,
+       "start": 1.707,
+       "end": 1.832
+      },
+      {
+       "text": "survives",
+       "emphasis": false,
+       "start": 1.832,
+       "end": 2.568
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 2.568,
+       "end": 2.652
+      },
+      {
+       "text": "swap:",
+       "emphasis": false,
+       "start": 2.652,
+       "end": 3.249
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 3.777,
+       "end": 3.888
+      },
+      {
+       "text": "research,",
+       "emphasis": false,
+       "start": 3.888,
+       "end": 4.749
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 4.916,
+       "end": 5.013
+      },
+      {
+       "text": "rough",
+       "emphasis": false,
+       "start": 5.013,
+       "end": 5.36
+      },
+      {
+       "text": "drafts,",
+       "emphasis": false,
+       "start": 5.36,
+       "end": 6.11
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 6.318,
+       "end": 6.443
+      },
+      {
+       "text": "cuts,",
+       "emphasis": false,
+       "start": 6.443,
+       "end": 7.041
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 7.054,
+       "end": 7.179
+      },
+      {
+       "text": "captions.",
+       "emphasis": false,
+       "start": 7.179,
+       "end": 7.985
+      }
+     ]
+    },
+    {
+     "id": "d6",
+     "from": 11398,
+     "durationInFrames": 171,
+     "speechFrames": 159,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Keep",
+       "emphasis": true,
+       "start": 0,
+       "end": 0.144
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.144,
+       "end": 0.255
+      },
+      {
+       "text": "three",
+       "emphasis": false,
+       "start": 0.269,
+       "end": 0.686
+      },
+      {
+       "text": "things",
+       "emphasis": false,
+       "start": 0.686,
+       "end": 1.102
+      },
+      {
+       "text": "that",
+       "emphasis": false,
+       "start": 1.102,
+       "end": 1.269
+      },
+      {
+       "text": "don't:",
+       "emphasis": false,
+       "start": 1.269,
+       "end": 1.63
+      },
+      {
+       "text": "what",
+       "emphasis": false,
+       "start": 2.227,
+       "end": 2.338
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 2.338,
+       "end": 2.449
+      },
+      {
+       "text": "think,",
+       "emphasis": true,
+       "start": 2.449,
+       "end": 2.936
+      },
+      {
+       "text": "what",
+       "emphasis": false,
+       "start": 2.963,
+       "end": 3.102
+      },
+      {
+       "text": "you've",
+       "emphasis": false,
+       "start": 3.102,
+       "end": 3.297
+      },
+      {
+       "text": "done,",
+       "emphasis": true,
+       "start": 3.297,
+       "end": 3.727
+      },
+      {
+       "text": "and",
+       "emphasis": false,
+       "start": 4.047,
+       "end": 4.116
+      },
+      {
+       "text": "how",
+       "emphasis": false,
+       "start": 4.116,
+       "end": 4.283
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 4.283,
+       "end": 4.463
+      },
+      {
+       "text": "answer",
+       "emphasis": true,
+       "start": 4.463,
+       "end": 4.783
+      },
+      {
+       "text": "people.",
+       "emphasis": false,
+       "start": 4.783,
+       "end": 5.241
+      }
+     ]
+    },
+    {
+     "id": "d7",
+     "from": 11569,
+     "durationInFrames": 131,
+     "speechFrames": 116,
+     "estimated": false,
+     "words": [
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.426
+      },
+      {
+       "text": "can",
+       "emphasis": false,
+       "start": 0.426,
+       "end": 0.592
+      },
+      {
+       "text": "build",
+       "emphasis": false,
+       "start": 0.606,
+       "end": 0.939
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 0.939,
+       "end": 1.009
+      },
+      {
+       "text": "window.",
+       "emphasis": true,
+       "start": 1.009,
+       "end": 1.551
+      },
+      {
+       "text": "It",
+       "emphasis": false,
+       "start": 1.981,
+       "end": 2.078
+      },
+      {
+       "text": "can't",
+       "emphasis": false,
+       "start": 2.078,
+       "end": 2.301
+      },
+      {
+       "text": "be",
+       "emphasis": false,
+       "start": 2.314,
+       "end": 2.426
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 2.426,
+       "end": 2.523
+      },
+      {
+       "text": "person",
+       "emphasis": true,
+       "start": 2.523,
+       "end": 3.051
+      },
+      {
+       "text": "standing",
+       "emphasis": false,
+       "start": 3.051,
+       "end": 3.551
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 3.564,
+       "end": 3.662
+      },
+      {
+       "text": "it.",
+       "emphasis": false,
+       "start": 3.676,
+       "end": 3.856
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "outro",
+   "from": 11700,
+   "durationInFrames": 900,
+   "audio": {
+    "src": "audio/vo/07-outro.mp3",
+    "from": 11715,
+    "durationInSeconds": 18.912
+   },
+   "beats": [
+    {
+     "id": "e1",
+     "from": 11715,
+     "durationInFrames": 233,
+     "speechFrames": 225,
+     "estimated": false,
+     "words": [
+      {
+       "text": "So,",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.245
+      },
+      {
+       "text": "why",
+       "emphasis": false,
+       "start": 0.733,
+       "end": 0.92
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 0.932,
+       "end": 1.07
+      },
+      {
+       "text": "everyone",
+       "emphasis": false,
+       "start": 1.083,
+       "end": 1.482
+      },
+      {
+       "text": "running?",
+       "emphasis": false,
+       "start": 1.482,
+       "end": 1.795
+      },
+      {
+       "text": "The",
+       "emphasis": false,
+       "start": 2.208,
+       "end": 2.27
+      },
+      {
+       "text": "window",
+       "emphasis": false,
+       "start": 2.283,
+       "end": 2.595
+      },
+      {
+       "text": "got",
+       "emphasis": false,
+       "start": 2.595,
+       "end": 2.82
+      },
+      {
+       "text": "cheap.",
+       "emphasis": true,
+       "start": 2.833,
+       "end": 3.208
+      },
+      {
+       "text": "The",
+       "emphasis": false,
+       "start": 3.62,
+       "end": 3.741
+      },
+      {
+       "text": "street",
+       "emphasis": false,
+       "start": 3.741,
+       "end": 3.982
+      },
+      {
+       "text": "got",
+       "emphasis": false,
+       "start": 3.982,
+       "end": 4.145
+      },
+      {
+       "text": "crowded.",
+       "emphasis": true,
+       "start": 4.157,
+       "end": 4.595
+      },
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 4.982,
+       "end": 5.082
+      },
+      {
+       "text": "being",
+       "emphasis": false,
+       "start": 5.095,
+       "end": 5.382
+      },
+      {
+       "text": "recognized",
+       "emphasis": true,
+       "start": 5.395,
+       "end": 6.058
+      },
+      {
+       "text": "became",
+       "emphasis": false,
+       "start": 6.07,
+       "end": 6.458
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 6.47,
+       "end": 6.545
+      },
+      {
+       "text": "thing",
+       "emphasis": false,
+       "start": 6.545,
+       "end": 6.895
+      },
+      {
+       "text": "worth",
+       "emphasis": false,
+       "start": 6.895,
+       "end": 7.083
+      },
+      {
+       "text": "owning.",
+       "emphasis": false,
+       "start": 7.083,
+       "end": 7.468
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "from": 11948,
+     "durationInFrames": 172,
+     "speechFrames": 164,
+     "estimated": false,
+     "words": [
+      {
+       "text": "If",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.08
+      },
+      {
+       "text": "this",
+       "emphasis": false,
+       "start": 0.08,
+       "end": 0.218
+      },
+      {
+       "text": "changed",
+       "emphasis": false,
+       "start": 0.218,
+       "end": 0.605
+      },
+      {
+       "text": "how",
+       "emphasis": false,
+       "start": 0.605,
+       "end": 0.693
+      },
+      {
+       "text": "you",
+       "emphasis": false,
+       "start": 0.693,
+       "end": 0.818
+      },
+      {
+       "text": "see",
+       "emphasis": false,
+       "start": 0.818,
+       "end": 1.03
+      },
+      {
+       "text": "your",
+       "emphasis": false,
+       "start": 1.03,
+       "end": 1.205
+      },
+      {
+       "text": "own",
+       "emphasis": false,
+       "start": 1.205,
+       "end": 1.442
+      },
+      {
+       "text": "feed,",
+       "emphasis": false,
+       "start": 1.455,
+       "end": 1.98
+      },
+      {
+       "text": "subscribe.",
+       "emphasis": true,
+       "start": 2.18,
+       "end": 2.855
+      },
+      {
+       "text": "And",
+       "emphasis": false,
+       "start": 3.268,
+       "end": 3.317
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 3.33,
+       "end": 3.38
+      },
+      {
+       "text": "next",
+       "emphasis": false,
+       "start": 3.38,
+       "end": 3.617
+      },
+      {
+       "text": "video",
+       "emphasis": false,
+       "start": 3.617,
+       "end": 4.13
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 4.28,
+       "end": 4.43
+      },
+      {
+       "text": "waiting",
+       "emphasis": false,
+       "start": 4.43,
+       "end": 4.83
+      },
+      {
+       "text": "right",
+       "emphasis": false,
+       "start": 4.83,
+       "end": 5.005
+      },
+      {
+       "text": "here.",
+       "emphasis": false,
+       "start": 5.005,
+       "end": 5.393
+      }
+     ]
+    },
+    {
+     "id": "e3",
+     "from": 12120,
+     "durationInFrames": 480,
+     "speechFrames": 161,
+     "estimated": false,
+     "words": [
+      {
+       "text": "Because",
+       "emphasis": false,
+       "start": 0,
+       "end": 0.27
+      },
+      {
+       "text": "everyone",
+       "emphasis": false,
+       "start": 0.282,
+       "end": 0.733
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 0.745,
+       "end": 0.882
+      },
+      {
+       "text": "using",
+       "emphasis": false,
+       "start": 0.895,
+       "end": 1.37
+      },
+      {
+       "text": "AI",
+       "emphasis": false,
+       "start": 1.482,
+       "end": 2.058
+      },
+      {
+       "text": "to",
+       "emphasis": false,
+       "start": 2.158,
+       "end": 2.27
+      },
+      {
+       "text": "stand",
+       "emphasis": false,
+       "start": 2.27,
+       "end": 2.632
+      },
+      {
+       "text": "out.",
+       "emphasis": true,
+       "start": 2.645,
+       "end": 2.933
+      },
+      {
+       "text": "Hardly",
+       "emphasis": false,
+       "start": 3.345,
+       "end": 3.683
+      },
+      {
+       "text": "anyone",
+       "emphasis": false,
+       "start": 3.683,
+       "end": 4.107
+      },
+      {
+       "text": "is",
+       "emphasis": false,
+       "start": 4.12,
+       "end": 4.208
+      },
+      {
+       "text": "standing",
+       "emphasis": true,
+       "start": 4.208,
+       "end": 4.633
+      },
+      {
+       "text": "in",
+       "emphasis": false,
+       "start": 4.633,
+       "end": 4.683
+      },
+      {
+       "text": "the",
+       "emphasis": false,
+       "start": 4.683,
+       "end": 4.745
+      },
+      {
+       "text": "window.",
+       "emphasis": true,
+       "start": 4.745,
+       "end": 5.27
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "music": {
+  "src": "audio/music/generated-bed.mp3",
+  "generated": true,
+  "durationInSeconds": 420.024,
+  "lufs": -16.5
+ }
+}
