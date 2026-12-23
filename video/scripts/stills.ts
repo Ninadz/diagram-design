@@ -100,16 +100,20 @@ const main = async () => {
       const page = shots.slice(i * PER_SHEET, (i + 1) * PER_SHEET);
       const columns = page.length > 4 ? 3 : 2;
       const cells = page.map((_, n) => `${(n % columns) * 640}_${Math.floor(n / columns) * 360}`);
-      const labelled = page.map(
-        (shot, n) =>
-          `[${n}]scale=636:356,pad=640:360:2:2:gray,drawtext=text='${shot.name} @${shot.frame}':x=8:y=338:fontsize=15:fontcolor=white:box=1:boxcolor=black@0.7[s${n}]`,
-      );
+      const cell = (shot: Shot, n: number, label: boolean) =>
+        [
+          `[${n}]scale=636:356,pad=640:360:2:2:gray`,
+          ...(label ? [`drawtext=text='${shot.name} @${shot.frame}':x=8:y=338:fontsize=15:fontcolor=white:box=1:boxcolor=black@0.7`] : []),
+        ].join(",") + `[s${n}]`;
       const stack = page.length > 1 ? `xstack=inputs=${page.length}:layout=${cells.join("|")}:fill=black` : "copy";
-      await ffmpeg(
-        ...page.flatMap((shot) => ["-i", path.join(out, `${shot.name}.jpg`)]),
-        ...["-filter_complex", `${labelled.join(";")};${page.map((_, n) => `[s${n}]`).join("")}${stack}`],
-        ...["-frames:v", "1", "-q:v", "3", path.join(out, `sheet-${i + 1}.jpg`)],
-      );
+      const draw = (label: boolean) =>
+        ffmpeg(
+          ...page.flatMap((shot) => ["-i", path.join(out, `${shot.name}.jpg`)]),
+          ...["-filter_complex", `${page.map((shot, n) => cell(shot, n, label)).join(";")};${page.map((_, n) => `[s${n}]`).join("")}${stack}`],
+          ...["-frames:v", "1", "-q:v", "3", path.join(out, `sheet-${i + 1}.jpg`)],
+        );
+      // Some ffmpeg builds cannot draw text. The sheet is still useful without it.
+      await draw(true).catch(() => draw(false));
     });
     await Promise.all(sheets);
   }

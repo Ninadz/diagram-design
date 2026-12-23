@@ -11,6 +11,7 @@ import { between, clamp01, ease, enter, flash, lerp, ramp, times } from "../comp
 import { Sfx } from "../components/Sfx";
 import { Shot } from "../components/Shot";
 import { At, Count, Panel, Pop } from "../components/ui";
+import { VoiceBars } from "../components/VoiceBars";
 import { color, font, HEIGHT, WIDTH } from "../theme";
 
 const COLUMNS = 5;
@@ -97,7 +98,7 @@ const Neighbours: React.FC = () => {
   const post = beat.at("personal");
   return (
     <>
-      <Pop beat={beat} at={beat.at("dentist")} x={544} y={448} w={724} h={560} from="left" sfx="impact" volume={0.55} rotate={-2}>
+      <Pop beat={beat} at={beat.at("Your")} x={544} y={448} w={724} h={560} from="left" sfx="impact" volume={0.55} rotate={-2}>
         <Panel tone="human" glow={0.35} style={{ padding: 40 }}>
           <div style={{ display: "flex", gap: 34 }}>
             <div style={{ width: 270, height: 270, borderRadius: 24, background: color.human, display: "grid", placeItems: "center" }}><Tooth /></div>
@@ -109,12 +110,7 @@ const Neighbours: React.FC = () => {
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: 24, marginTop: 44 }}>
             <div style={{ width: 84, height: 84, borderRadius: 42, background: color.human, display: "grid", placeItems: "center" }}><Play size={42} fill={color.bg} color={color.bg} /></div>
-            <svg width={530} height={100}>
-              {times(35, (i) => {
-                const height = 12 + 76 * Math.abs(Math.sin(beat.t / 4.5 + i * 0.9) * Math.sin(i * 0.47 + beat.t / 17));
-                return <rect key={i} x={i * 15} y={50 - height / 2} width={8} height={height} rx={4} fill={i * 15 < 90 + beat.t * 1.6 ? color.human : color.line} />;
-              })}
-            </svg>
+            <VoiceBars scene="hook" width={530} height={100} />
           </div>
         </Panel>
       </Pop>

@@ -31,7 +31,7 @@
   },
   "type": "module",
   "scripts": {
-    "setup:audio": "python3 -m venv .venv && .venv/bin/pip install -r requirements.txt",
+    "setup:audio": "tsx scripts/setup_audio.ts",
     "audio": "tsx scripts/generate_audio.ts",
     "studio": "remotion studio",
     "typecheck": "tsc --noEmit",

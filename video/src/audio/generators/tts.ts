@@ -36,13 +36,15 @@ const here = import.meta.dirname;
 const projectRoot = path.resolve(here, "../../..");
 const cacheDir = path.join(projectRoot, ".cache", "tts");
 
+export const systemPython = process.platform === "win32" ? "python" : "python3";
+
 export const findPython = (): string => {
   const candidates = [
     env("PYTHON"),
     path.join(projectRoot, ".venv", "bin", "python"),
     path.join(projectRoot, ".venv", "Scripts", "python.exe"),
   ].filter(Boolean);
-  return candidates.find((candidate) => existsSync(candidate)) ?? "python3";
+  return candidates.find((candidate) => existsSync(candidate)) ?? systemPython;
 };
 
 export const python = (
