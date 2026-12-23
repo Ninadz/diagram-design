@@ -359,9 +359,9 @@ const Overnight: React.FC = () => {
       <Pop beat={beat} at={zero} x={450} y={450} from="left">
         <div style={{ textAlign: "center" }}><div style={{ ...headline, fontSize: 330 }}>0</div><div style={{ ...headline, fontSize: 66, color: color.muted }}>followers</div></div>
       </Pop>
-      <At x={1470} y={450} opacity={ramp(beat.t, [million - 34, million - 26])}>
+      <At x={1474} y={450} opacity={ramp(beat.t, [million - 34, million - 26])}>
         <div style={{ textAlign: "center" }}>
-          <div style={{ ...headline, fontSize: 142, letterSpacing: "-0.05em", height: 330, display: "grid", placeItems: "center", color: color.human }}><Count value={1_000_000} progress={views} /></div>
+          <div style={{ ...headline, fontSize: 126, letterSpacing: "-0.05em", height: 330, display: "grid", placeItems: "center", color: color.human }}><Count value={1_000_000} progress={views} /></div>
           <div style={{ ...headline, fontSize: 66, color: color.muted }}>people</div>
         </div>
       </At>

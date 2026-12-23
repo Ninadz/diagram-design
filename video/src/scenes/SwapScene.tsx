@@ -351,7 +351,7 @@ const TwoColumns: React.FC = () => {
                       <span style={{ ...headline, fontSize: 46, whiteSpace: "nowrap" }}>{label}</span>
                     </>
                   ) : (
-                    <span style={{ ...headline, fontSize: 96, color: color.humanDim, width: "100%", textAlign: "center" }}>{i + 1}</span>
+                    <span style={{ ...headline, fontSize: 96, color: color.human, opacity: 0.68, width: "100%", textAlign: "center" }}>{i + 1}</span>
                   )}
                 </div>
               </At>
