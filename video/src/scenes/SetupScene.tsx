@@ -1,6 +1,7 @@
 import { Cog, Footprints, Store, TriangleAlert, type LucideIcon } from "lucide-react";
 import { AbsoluteFill } from "remotion";
 import { crowd, Stampede } from "../components/art/Figure";
+import { Rays, Trophy } from "../components/art/Trophy";
 import { Background } from "../components/Background";
 import { CameraRig } from "../components/CameraRig";
 import { useBeat } from "../components/clock";
@@ -16,11 +17,15 @@ import { color, font, HEIGHT, WIDTH, type Tone } from "../theme";
 const BASE = 800;
 const PER_BILLION = 1.08;
 
-/** s1: only the two numbers the source gives, drawn to scale from zero. */
+/** s1: the prize, then the only two numbers the source gives, drawn to scale from zero. */
 const Prize: React.FC = () => {
   const beat = useBeat("s1");
   const at = beat.at("$480");
   const before = enter(beat.t, beat.at("Goldman"), "smooth");
+  // The trophy shrinks into the heading of the chart.
+  const raise = enter(beat.t, beat.at("Start") - 6, "snappy");
+  const tuck = enter(beat.t, beat.at("Goldman") - 9, "smooth");
+  const shine = flash(beat.t, beat.at("prize"), 20);
   const after = ramp(beat.t, [at - 4, at + 40], [0, 1], ease.out);
   const bars = [
     { x: 1190, value: 250, label: "2023", grown: before, fill: color.line },
@@ -28,11 +33,14 @@ const Prize: React.FC = () => {
   ];
   return (
     <>
+      <Sfx name="chime" at={beat.from + beat.at("prize")} volume={0.8} />
       <Sfx name="riser" at={beat.from + at - 60} volume={0.75} />
       <Sfx name="impact" at={beat.from + at + 6} volume={0.7} />
-      <At x={600} y={430} w={820}>
-        <Label size={34}>The creator economy</Label>
-        <div style={{ ...headline, fontSize: 262, letterSpacing: "-0.055em", marginTop: 6, whiteSpace: "nowrap", opacity: before }}>
+      <At x={600} y={255} w={820} opacity={clamp01((tuck - 0.94) / 0.05)}>
+        <Label size={34} style={{ paddingLeft: 68 }}>The creator economy</Label>
+      </At>
+      <At x={600} y={454} w={820}>
+        <div style={{ ...headline, fontSize: 262, letterSpacing: "-0.055em", whiteSpace: "nowrap", opacity: before }}>
           <Count value={lerp(250, 480, after)} progress={1} prefix="$" />
           <span style={{ fontSize: 120, letterSpacing: 0 }}> B</span>
         </div>
@@ -41,7 +49,11 @@ const Prize: React.FC = () => {
         </div>
       </At>
       <svg width={WIDTH} height={HEIGHT} style={{ position: "absolute" }}>
-        <path d={`M1040 ${BASE}H1690`} stroke={color.line} strokeWidth={4} />
+        <path d={`M1040 ${BASE}H${lerp(1040, 1690, before)}`} stroke={color.line} strokeWidth={4} opacity={clamp01(before * 8)} />
+        <g transform={`translate(${lerp(WIDTH / 2, 216, tuck)},${lerp(445 + (1 - raise) * 260, 255, tuck)})`}>
+          <g opacity={raise * (1 - tuck) * (0.75 + 0.25 * shine)}><Rays turn={beat.t * 0.35} reach={640 + 60 * shine} /></g>
+          <g opacity={clamp01(raise * 2)} transform={`scale(${lerp(1.42 + 0.1 * shine, 0.135, tuck) * lerp(0.7, 1, raise)})`}><Trophy /></g>
+        </g>
         {bars.map(({ x, value, label, grown, fill }) => {
           const height = value * PER_BILLION * grown;
           return (
@@ -141,18 +153,20 @@ const RoadMap: React.FC = () => {
   return (
     <>
       <svg width={WIDTH} height={HEIGHT} style={{ position: "absolute", overflow: "visible" }}>
-        <path d={`M180 430H${WIDTH + 300}`} stroke={color.line} strokeWidth={8} strokeDasharray="4 26" strokeLinecap="round" opacity={ramp(beat.t, [lead - 20, lead])} />
+        <path d={`M180 430H${WIDTH + 300}`} stroke={color.line} strokeWidth={8} strokeDasharray="4 26" strokeLinecap="round" />
         <path d={`M180 430H${lerp(reach, WIDTH + 200, onward)}`} stroke={color.text} strokeWidth={10} strokeLinecap="round" opacity={beat.t > lead - 8 ? 1 : 0} />
       </svg>
       {STOPS.map(({ word, icon, name, tone }, i) => {
         const at = beat.at(word) - 3;
         const land = enter(beat.t, at, "bouncy");
-        const idle = enter(beat.t, lead - 26 + i * 5, "smooth");
+        const idle = enter(beat.t, -2 + i * 6, "snappy");
         return (
           <At key={word} x={xs[i]!} y={430} opacity={idle}>
             <Sfx name={i === 2 ? "impact" : "pop"} at={beat.from + at} volume={i === 2 ? 0.8 : 1.5} />
             <div style={{ display: "flex", flexDirection: "column", alignItems: "center", height: 240, transform: `scale(${lerp(0.72, 1, land)})` }}>
-              <IconTile icon={icon} size={240} tone={land > 0.3 ? tone : "neutral"} filled={land > 0.3} style={{ flexShrink: 0 }} />
+              <IconTile icon={land > 0.3 ? icon : undefined} size={240} tone={land > 0.3 ? tone : "neutral"} filled={land > 0.3} style={{ flexShrink: 0 }}>
+                <span style={{ ...headline, fontSize: 132, color: color.muted }}>{i + 1}</span>
+              </IconTile>
               <div style={{ ...headline, fontSize: 74, marginTop: 40, whiteSpace: "nowrap", opacity: land }}>{name}</div>
               <Label size={32} style={{ marginTop: 12, opacity: land }}>Chapter {i + 1}</Label>
             </div>

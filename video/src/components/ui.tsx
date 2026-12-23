@@ -138,12 +138,14 @@ export const Panel: React.FC<{
 );
 
 export const IconTile: React.FC<{
-  icon: LucideIcon;
+  icon?: LucideIcon;
   tone?: Tone;
   size?: number;
   filled?: boolean;
   style?: CSSProperties;
-}> = ({ icon: Glyph, tone = "machine", size = 96, filled, style }) => (
+  /** Shown when there is no icon. */
+  children?: ReactNode;
+}> = ({ icon: Glyph, tone = "machine", size = 96, filled, style, children }) => (
   <div
     style={{
       width: size,
@@ -157,7 +159,7 @@ export const IconTile: React.FC<{
       ...style,
     }}
   >
-    <Glyph size={size * 0.54} strokeWidth={2.2} color={filled ? color.bg : tones[tone].main} />
+    {Glyph ? <Glyph size={size * 0.54} strokeWidth={2.2} color={filled ? color.bg : tones[tone].main} /> : children}
   </div>
 );
 

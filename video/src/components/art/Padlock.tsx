@@ -21,7 +21,7 @@ export const Padlock: React.FC<{
       />
     </g>
     <rect x={-76} y={-8} width={152} height={124} rx={22} fill={tint} />
-    <rect x={-76} y={-8} width={152} height={20} rx={10} fill="#FFFFFF" opacity={0.22} />
+    <path d="M-76 14A22 22 0 0 1 -54 -8H54A22 22 0 0 1 76 14Z" fill="#FFFFFF" opacity={0.22} />
     <circle cx={0} cy={44} r={15} fill={color.bg} />
     <path d="M-7 48H7L11 82H-11Z" fill={color.bg} />
     {label ? (

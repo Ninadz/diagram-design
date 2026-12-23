@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { SOURCES, type SourceId } from "../script/sources";
 import { color, font, SAFE, tones, type Tone } from "../theme";
 import { useVideoFrame } from "./clock";
@@ -15,8 +16,8 @@ const useSlide = ({ from, to }: Span) => {
 
 /** Slide-in label for a key idea, on the left just above the captions. */
 export const LowerThird: React.FC<
-  Span & { title: string; detail?: string; tone?: Tone; bottom?: number }
-> = ({ title, detail, tone = "machine", bottom = 246, ...span }) => {
+  Span & { title: string; detail?: string; tone?: Tone; bottom?: number; icon?: ReactNode }
+> = ({ title, detail, tone = "machine", bottom = 246, icon, ...span }) => {
   const slide = useSlide(span);
   if (!slide) return null;
   const text = ramp(slide.t, [5, 18], [0, 1], ease.out);
@@ -48,7 +49,10 @@ export const LowerThird: React.FC<
             textShadow: `0 0 26px ${color.bg}, 0 0 10px ${color.bg}`,
           }}
         >
-          <div style={{ fontWeight: 800, fontSize: 50, color: color.text }}>{title}</div>
+          <div style={{ display: "flex", alignItems: "center", gap: 16, fontWeight: 800, fontSize: 50, color: color.text }}>
+            {icon}
+            {title}
+          </div>
           {detail ? (
             <div style={{ fontWeight: 550, fontSize: 31, color: color.muted, marginTop: 2 }}>
               {detail}

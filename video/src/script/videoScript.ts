@@ -149,7 +149,8 @@ export const videoScript = scriptSchema.parse({
         {
           id: "s1",
           text: "Start with the *prize.* Goldman Sachs says the creator economy could hit {four hundred and eighty billion dollars|*$480* *billion*} by 2027.",
-          visual: "Two bars, $250B and $480B, under a counting hero number.",
+          visual:
+            "A trophy, lit from behind. It shrinks into the heading of two bars, $250B and $480B, beside a counting hero number.",
           interrupt: "diagram",
           sources: ["goldman"],
         },
@@ -178,7 +179,7 @@ export const videoScript = scriptSchema.parse({
         {
           id: "s5",
           text: "To answer that, you need to see three things: a *street,* a *machine,* and a *trap.*",
-          visual: "Three icons land on a line that becomes the chapter roadmap.",
+          visual: "Three numbered stops on a road. Each one turns over into its icon as it is named.",
           interrupt: "layout",
         },
       ],

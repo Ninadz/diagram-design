@@ -247,7 +247,14 @@ const LocksOff: React.FC = () => {
 };
 
 const LockTitle: React.FC<{ number: number; name: string; from: number; to: number }> = ({ number, name, from, to }) => (
-  <LowerThird title={`Lock ${number}: ${name}`} from={from} to={to} tone="human" bottom={870} />
+  <LowerThird
+    title={`Lock ${number}: ${name}`}
+    icon={<svg width={36} height={52} viewBox="-78 -110 156 228"><Padlock x={0} y={0} /></svg>}
+    from={from}
+    to={to}
+    tone="human"
+    bottom={870}
+  />
 );
 
 const FOLLOWERS = times(5, (i) => ({ x: 960 + Math.cos(i * 1.257 - 1.2) * 232, y: 470 + Math.sin(i * 1.257 - 1.2) * 190 }));
@@ -406,9 +413,14 @@ const Receipt: React.FC<{ lines: number[]; total: number; half?: "top" | "bottom
 const Rent: React.FC = () => {
   const bill = useBeat("a8");
   const cut = useBeat("a9");
+  // The lock snaps shut, then shrinks into the heading as the bill arrives.
+  const shut = bill.at("lock") - 1;
+  const rent = bill.at("rent");
+  const tuck = enter(bill.t, rent - 9, "smooth");
+  const drop = (enter(bill.t, rent - 4, "snappy") - 1) * 260;
   const slice = cut.at("cut") - 1;
   const lines = ITEMS.map(({ word }) => ramp(bill.t, [bill.at(word) - 3, bill.at(word) + 7], [0, 1], ease.out));
-  const feed = 0.3 + 0.115 * lines.reduce((sum, line) => sum + line, 0) + 0.24 * ramp(bill.t, [bill.at("weekend") + 6, bill.at("weekend") + 14]);
+  const feed = 0.3 * ramp(bill.t, [rent - 1, rent + 12], [0, 1], ease.out) + 0.115 * lines.reduce((sum, line) => sum + line, 0) + 0.24 * ramp(bill.t, [bill.at("weekend") + 6, bill.at("weekend") + 14]);
   const apart = ramp(cut.t, [slice + 3, slice + 30], [0, 1], ease.in);
   const blade = ramp(cut.t, [slice - 6, slice + 5], [-0.35, 1.35], ease.linear);
   const aside = ramp(cut.t, [slice + 16, slice + 44]);
@@ -416,12 +428,19 @@ const Rent: React.FC = () => {
   const x = lerp(960, 480, aside);
   return (
     <>
+      <Sfx name="click" at={bill.from + shut} volume={2} />
+      <Sfx name="whoosh" at={bill.from + rent - 7} volume={0.8} />
       {ITEMS.map(({ word }) => <Sfx key={word} name="click" at={bill.from + bill.at(word) - 2} volume={1.5} />)}
+      {tuck < 0.95 ? (
+        <Stage>
+          <g opacity={1 - clamp01((tuck - 0.82) / 0.12)}><Padlock x={lerp(960, 196, tuck)} y={lerp(440, 175, tuck)} scale={lerp(2.5, 0.23, tuck) * (1 + 0.07 * flash(bill.t, shut, 9))} open={1 - enter(bill.t, shut - 3, "slam")} /></g>
+        </Stage>
+      ) : null}
       <Sfx name="impact" at={bill.from + bill.at("weekend") + 12} volume={0.5} />
       <Sfx name="whoosh" at={cut.from + slice - 8} volume={1.6} />
       <Sfx name="impact" at={cut.from + slice + 1} volume={0.6} />
       {cut.t < slice ? (
-        <At x={960} y={478} w={620} h={690}>
+        <At x={960} y={478 + drop} w={620} h={690}>
           <Receipt lines={lines} total={ramp(bill.t, [bill.at("weekend") + 10, bill.at("weekend") + 16])} length={feed} />
         </At>
       ) : (
@@ -431,7 +450,7 @@ const Rent: React.FC = () => {
           <At x={480} y={600} opacity={aside}><div style={{ ...headline, fontSize: 82, color: color.machine, textAlign: "center", whiteSpace: "nowrap" }}>almost nothing</div></At>
         </>
       )}
-      <At x={960} y={140} opacity={cut.t < slice ? ramp(bill.t, [0, 8]) : 0}><div style={{ width: 760, height: 34, borderRadius: 17, background: color.panelHigh, border: `3px solid ${color.line}`, boxSizing: "border-box" }} /></At>
+      <At x={960} y={140 + drop} opacity={cut.t < slice ? 1 : 0}><div style={{ width: 760, height: 34, borderRadius: 17, background: color.panelHigh, border: `3px solid ${color.line}`, boxSizing: "border-box" }} /></At>
       {blade > -0.35 && blade < 1.35 ? (
         <Stage><path d={`M${560 + blade * 800 - 260} ${404 - blade * 70 + 23}L${560 + blade * 800} ${404 - blade * 70}`} stroke="#D7F1FF" strokeWidth={13} strokeLinecap="round" /><path d={`M${560 + blade * 800 - 520} ${404 - blade * 70 + 46}L${560 + blade * 800} ${404 - blade * 70}`} stroke={color.machine} strokeWidth={30} strokeLinecap="round" opacity={0.45} /></Stage>
       ) : null}
