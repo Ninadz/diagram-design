@@ -502,7 +502,7 @@ export const videoScript = scriptSchema.parse({
           id: "d3",
           text: "Before you post, *swap* your name for a *competitor's.* If the post still *works,* it was never really *yours.*",
           visual:
-            "The split-flap sign over the window flips from YOU to COMPETITOR. The post does not change at all.",
+            "The split-flap sign over the post flips from YOUR NAME to COMPETITOR. The post does not change at all.",
           interrupt: "diagram",
         },
         {

@@ -4,6 +4,9 @@
   "private": true,
   "description": "Why is everyone racing to build a social media presence with AI? A 7-minute explainer rendered with Remotion.",
   "license": "MIT",
+  "engines": {
+    "node": ">=20.12"
+  },
   "dependencies": {
     "@remotion/cli": "4.0.551",
     "@remotion/fonts": "4.0.551",

@@ -129,7 +129,10 @@ const request = async (url: string, init: RequestInit): Promise<Response> => {
     const retryable = response.status === 429 || response.status >= 500;
     if (!retryable || attempt === 3) {
       const body = (await response.text()).slice(0, 300);
-      throw new Error(`${new URL(url).host} answered ${response.status}: ${body}`);
+      const hint = [401, 402, 403, 429].includes(response.status)
+        ? "\nCheck the key and the credit on it, or use the free voice: npm run audio -- --provider=edge"
+        : "";
+      throw new Error(`${new URL(url).host} answered ${response.status}: ${body}${hint}`);
     }
     await new Promise((resolve) => setTimeout(resolve, 2000 * (attempt + 1)));
   }
