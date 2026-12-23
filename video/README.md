@@ -74,7 +74,7 @@ Start them at 6:43 or later.
 `npm run normalize` applies one gain to the whole mix, limits true peaks, copies the picture untouched, and measures the result. To check any file by hand:
 
 ```bash
-ffmpeg -hide_banner -nostdin -i out/video-14lufs.mp4 -af ebur128=peak=true -f null -
+ffmpeg -hide_banner -nostdin -i out/video-14lufs.mp4 -vn -af ebur128=peak=true:framelog=verbose -f null -
 ```
 
 ## Chapters for the description

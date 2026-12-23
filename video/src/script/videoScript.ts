@@ -242,14 +242,15 @@ export const videoScript = scriptSchema.parse({
           id: "a7",
           text: "So a baker with *zero* followers can wake up in front of a *million* people.",
           visual:
-            "A phone on a bedside table. Followers: 0. Views roll up to 1,000,000.",
+            "A phone drops in, playing the baker's first video. Followers: 0. Views roll up to 1,000,000.",
           interrupt: "camera",
           pause: 1.3,
         },
         {
           id: "a8",
           text: "The second lock was *rent.* One decent video meant a *camera,* a *script,* an *editor,* and most of your *weekend.*",
-          visual: "A receipt prints line by line, one item per word.",
+          visual:
+            "A padlock snaps shut and shrinks into the heading. A receipt prints line by line, one item per word.",
           interrupt: "layout",
         },
         {
@@ -312,7 +313,7 @@ export const videoScript = scriptSchema.parse({
           id: "b3",
           text: "AI pulls the *research* and roughs out a *script.* It cleans up the audio, *cuts* the pauses, and adds the *captions.*",
           visual:
-            "The flowchart lights up node by node: research, script, cut, caption.",
+            "The flowchart lights up node by node: research, script, audio, cut, captions. The edit fills in below it.",
           interrupt: "diagram",
         },
         {
@@ -449,7 +450,8 @@ export const videoScript = scriptSchema.parse({
         {
           id: "c8",
           text: "But look at what's being punished here: *sameness.* You can use the same tools and never cross that line. Picture two *bakers.*",
-          visual: "The screen splits down the middle into two shopfronts.",
+          visual:
+            "SAMENESS fills the screen. Someone walks up to a line with the same five tools. The line splits the screen into two shopfronts.",
           interrupt: "layout",
         },
         {
@@ -516,13 +518,13 @@ export const videoScript = scriptSchema.parse({
         {
           id: "d5",
           text: "So let the *machine* have everything that survives the swap: the research, the rough drafts, the cuts, the captions.",
-          visual: "Four cards drop into a cyan column marked MACHINE.",
+          visual: "Cyan lines draw a window marked MACHINE. One job drops into each of its four panes.",
           interrupt: "layout",
         },
         {
           id: "d6",
           text: "*Keep* the three things that don't: what you *think,* what you've *done,* and how you *answer* people.",
-          visual: "Three cards land in an amber column marked YOU.",
+          visual: "The window moves aside for an amber card marked YOU, and three more link to it.",
           interrupt: "diagram",
           pause: 1.6,
         },

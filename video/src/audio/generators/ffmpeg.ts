@@ -45,12 +45,12 @@ export const measureSeconds = async (file: string): Promise<number> => {
   return seconds;
 };
 
-/** Integrated loudness (LUFS) and true peak (dBTP). */
+/** Integrated loudness (LUFS) and true peak (dBTP). Skips the picture in a video. */
 export const measureLoudness = async (
   file: string,
 ): Promise<{ lufs: number; peak: number }> => {
   const { stderr } = await ffmpeg(
-    ...["-i", file, "-af", "ebur128=peak=true:framelog=quiet"],
+    ...["-i", file, "-map", "0:a:0", "-af", "ebur128=peak=true:framelog=verbose"],
     ...["-f", "null", "-"],
   );
   const summary = stderr.slice(stderr.lastIndexOf("Summary:"));

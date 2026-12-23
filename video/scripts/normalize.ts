@@ -37,10 +37,11 @@ if (values.measure) process.exit(0);
 
 // One fixed gain keeps the balance of the mix. Only the few peaks that would
 // then pass the ceiling are limited, at 4x sampling so true peaks count.
-const limit = (10 ** (CEILING / 20)).toFixed(4);
 const draft = output.replace(/\.mp4$/, ".draft.mp4");
 let gain = TARGET - before.lufs;
+let ceiling = CEILING;
 for (let pass = 1; ; pass++) {
+  const limit = (10 ** (ceiling / 20)).toFixed(4);
   await ffmpeg(
     ...["-i", input, "-map", "0:v", "-map", "0:a", "-c:v", "copy"],
     ...["-af", `volume=${gain.toFixed(2)}dB,aresample=192000,alimiter=limit=${limit}:attack=2:release=60:level=false,aresample=48000`],
@@ -60,4 +61,5 @@ for (let pass = 1; ; pass++) {
     process.exit(1);
   }
   gain += off;
+  if (after.peak > LOUDEST_PEAK) ceiling -= after.peak - LOUDEST_PEAK + 0.1;
 }
