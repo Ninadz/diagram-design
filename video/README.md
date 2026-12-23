@@ -6,7 +6,7 @@ A 7-minute explainer, built entirely in code with [Remotion](https://www.remotio
 
 ## Quick start
 
-You need Node 20.12 or newer, Python 3.10 or newer, and ffmpeg.
+You need Node 20.12 or newer, Python 3.10 or newer, and ffmpeg 4.2 or newer.
 
 ```bash
 cd video
