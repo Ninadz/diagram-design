@@ -1,10 +1,22 @@
-import type { LucideIcon } from "lucide-react";
+import { MousePointer2, type LucideIcon } from "lucide-react";
 import type { CSSProperties, ReactNode } from "react";
 import type { SfxName } from "../audio/manifest";
-import { color, font, tones, type Tone } from "../theme";
+import { color, font, HEIGHT, tones, WIDTH, type Tone } from "../theme";
 import type { BeatClock } from "./clock";
 import { ease, enter, lerp, ramp, type SpringName } from "./motion";
 import { Sfx } from "./Sfx";
+
+/** Full-frame SVG in video coordinates. */
+export const Stage: React.FC<{ children: ReactNode }> = ({ children }) => (
+  <svg
+    width={WIDTH}
+    height={HEIGHT}
+    viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
+    style={{ position: "absolute", overflow: "visible" }}
+  >
+    {children}
+  </svg>
+);
 
 /** Absolutely placed by its centre, in 1920 by 1080 coordinates. */
 export const At: React.FC<{
@@ -301,3 +313,36 @@ export const Stamp: React.FC<{ t: number; at: number; tone?: Tone; size?: number
     </div>
   );
 };
+
+/** Mouse pointer. `press` 0 to 1 squeezes it and sends out a ring. */
+export const Cursor: React.FC<{ x: number; y: number; press?: number; opacity?: number }> = ({
+  x,
+  y,
+  press = 0,
+  opacity,
+}) => (
+  <div style={{ position: "absolute", left: x, top: y, opacity }}>
+    {press > 0 && press < 1 ? (
+      <div
+        style={{
+          position: "absolute",
+          left: -60 * press,
+          top: -60 * press,
+          width: 120 * press,
+          height: 120 * press,
+          borderRadius: "50%",
+          border: `6px solid ${color.text}`,
+          boxSizing: "border-box",
+          opacity: 1 - press,
+        }}
+      />
+    ) : null}
+    <MousePointer2
+      size={78}
+      fill={color.text}
+      color={color.bg}
+      strokeWidth={1.6}
+      style={{ position: "absolute", left: -12, top: -12, transform: `scale(${1 - 0.22 * Math.sin(Math.PI * press)})`, transformOrigin: "12px 12px" }}
+    />
+  </div>
+);

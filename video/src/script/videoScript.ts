@@ -371,6 +371,7 @@ export const videoScript = scriptSchema.parse({
           visual:
             "A runner sprints on a chessboard floor that slides backwards. The quote sets itself word by word.",
           interrupt: "layout",
+          captions: false,
           sources: ["carroll"],
           pause: 1.4,
         },

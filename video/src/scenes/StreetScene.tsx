@@ -11,17 +11,12 @@ import { ChapterCard, ChapterTag } from "../components/Chapter";
 import { useBeat } from "../components/clock";
 import { headline, Label, Spoken } from "../components/Kinetic";
 import { LowerThird, SourceTag } from "../components/Labels";
+import { Marked } from "../components/Marked";
 import { between, clamp01, ease, enter, flash, lerp, ramp, times } from "../components/motion";
 import { Sfx } from "../components/Sfx";
 import { Shot } from "../components/Shot";
-import { At, Count, Meter, Panel, Phone, Pop } from "../components/ui";
-import { color, font, HEIGHT, WIDTH } from "../theme";
-
-const Stage: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <svg width={WIDTH} height={HEIGHT} viewBox={`0 0 ${WIDTH} ${HEIGHT}`} style={{ position: "absolute", overflow: "visible" }}>
-    {children}
-  </svg>
-);
+import { At, Count, Meter, Panel, Phone, Pop, Stage } from "../components/ui";
+import { color, font, WIDTH } from "../theme";
 
 const Pavement: React.FC<{ y: number }> = ({ y }) => (
   <>
@@ -315,15 +310,6 @@ const Network: React.FC = () => {
         <Quote />
       </Pop>
     </>
-  );
-};
-
-const Marked: React.FC<{ t: number; at: number; children: React.ReactNode }> = ({ t, at, children }) => {
-  const drawn = ramp(t, [at, at + 14], [0, 100], ease.out);
-  return (
-    <span style={{ backgroundImage: `linear-gradient(${color.machine}, ${color.machine})`, backgroundRepeat: "no-repeat", backgroundSize: `${drawn}% 100%`, color: drawn > 45 ? color.bg : color.text, borderRadius: 8, padding: "0 9px", boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}>
-      {children}
-    </span>
   );
 };
 

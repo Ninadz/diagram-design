@@ -119,6 +119,7 @@ export const ChapterTag: React.FC<{ scene: SceneId; tone?: Tone }> = ({
         fontWeight: 600,
         fontSize: 28,
         color: color.muted,
+        textShadow: `0 0 14px ${color.bg}, 0 0 6px ${color.bg}`,
       }}
     >
       <span style={{ width: 12, height: 34, borderRadius: 4, background: tones[tone].main }} />

@@ -67,7 +67,7 @@ const main = async () => {
 
   const browserExecutable = process.env.REMOTION_CHROME ?? null;
   const [serveUrl, puppeteerInstance] = await Promise.all([
-    bundle({ entryPoint: path.join(root, "src/index.ts") }),
+    bundle({ entryPoint: path.join(root, "src/index.ts"), symlinkPublicDir: true }),
     openBrowser("chrome", { browserExecutable, chromiumOptions: { gl: "angle-egl" } }),
   ]);
   const inputProps = { showSafeArea: Boolean(values.safe) };
@@ -94,7 +94,7 @@ const main = async () => {
   await puppeteerInstance.close({ silent: true });
 
   if (!fullSize) {
-    for (let i = 0; i * PER_SHEET < shots.length; i++) {
+    const sheets = Array.from({ length: Math.ceil(shots.length / PER_SHEET) }, async (_sheet, i) => {
       const page = shots.slice(i * PER_SHEET, (i + 1) * PER_SHEET);
       const columns = page.length > 4 ? 3 : 2;
       const cells = page.map((_, n) => `${(n % columns) * 640}_${Math.floor(n / columns) * 360}`);
@@ -108,7 +108,8 @@ const main = async () => {
         ...["-filter_complex", `${labelled.join(";")};${page.map((_, n) => `[s${n}]`).join("")}${stack}`],
         ...["-frames:v", "1", "-q:v", "3", path.join(out, `sheet-${i + 1}.jpg`)],
       );
-    }
+    });
+    await Promise.all(sheets);
   }
   console.log(`${shots.length} stills in ${path.relative(root, out)}/`);
 };

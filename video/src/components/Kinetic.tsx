@@ -87,7 +87,7 @@ export const Slam: React.FC<{
 };
 
 /** Strikes its children through at frame `at`. */
-export const Strike: React.FC<{ t: number; at: number; tone?: Tone; children: ReactNode }> = ({
+export const Strike: React.FC<{ t: number; at: number; tone?: Tone | "white"; children: ReactNode }> = ({
   t,
   at,
   tone = "neutral",
@@ -95,8 +95,8 @@ export const Strike: React.FC<{ t: number; at: number; tone?: Tone; children: Re
 }) => {
   const drawn = ramp(t, [at, at + 9], [0, 1], ease.out);
   return (
-    <span style={{ position: "relative", display: "inline-block", opacity: 1 - 0.45 * drawn }}>
-      {children}
+    <span style={{ position: "relative", display: "inline-block" }}>
+      <span style={{ display: "inline-block", opacity: 1 - 0.5 * drawn }}>{children}</span>
       <span
         style={{
           position: "absolute",
@@ -105,8 +105,8 @@ export const Strike: React.FC<{ t: number; at: number; tone?: Tone; children: Re
           width: `${106 * drawn}%`,
           height: "0.1em",
           borderRadius: "0.05em",
-          background: tones[tone].main,
-          transform: "rotate(-2deg)",
+          background: tone === "white" ? color.text : tones[tone].main,
+          transform: "rotate(-1.1deg)",
           transformOrigin: "0 50%",
         }}
       />

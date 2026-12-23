@@ -68,8 +68,11 @@ export const SourceTag: React.FC<Span & { id: SourceId }> = ({ id, ...span }) =>
     <div
       style={{
         position: "absolute",
-        right: 1920 - SAFE.right,
-        top: SAFE.top + 2,
+        right: 1920 - SAFE.right - 14,
+        top: SAFE.top - 5,
+        padding: "7px 14px",
+        borderRadius: 10,
+        background: `${color.bgDeep}B8`,
         fontFamily: font.mono,
         fontWeight: 500,
         fontSize: 25,

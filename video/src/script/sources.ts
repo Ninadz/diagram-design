@@ -84,7 +84,8 @@ export const SOURCES = {
   merriamWebster: {
     tag: "Merriam-Webster, Word of the Year 2025 and 2026",
     url: "https://www.merriam-webster.com/wordplay/word-of-the-year",
-    claim: "The 2026 Word of the Year: Agency. (2025: Slop.)",
+    claim:
+      "2026: agency, in part “the ability and freedom to exert one's own will”. 2025: slop, “digital content of low quality that is produced usually in quantity by means of artificial intelligence”.",
   },
 } as const satisfies Record<
   string,
