@@ -287,7 +287,7 @@ const TwoColumns: React.FC = () => {
   const jobs = useBeat("d5");
   const keep = useBeat("d6");
   const aside = ramp(keep.t, [-10, 10]);
-  const drawn = ramp(jobs.t, [0, 34], [0, 1], ease.inOut);
+  const drawn = ramp(jobs.t, [-5, 32], [0, 1], ease.pen);
   const win = { x: lerp(1290, 400, aside), y: lerp(486, 560, aside), scale: lerp(1, 0.67, aside) };
   const her = enter(keep.t, 2, "smooth");
   return (
@@ -366,7 +366,7 @@ const TwoColumns: React.FC = () => {
 /** d7: the picture the whole video has been walking towards. */
 const Peak: React.FC = () => {
   const beat = useBeat("d7");
-  const draw = ramp(beat.t, [-2, beat.at("window") + 4], [0, 1], ease.inOut);
+  const draw = ramp(beat.t, [-6, beat.at("window") + 4], [0, 1], ease.pen);
   const step = beat.at("person") - 5;
   const on = beat.at("standing");
   const light = beat.t < on ? 0 : clamp01(0.55 + 0.45 * enter(beat.t, on, "smooth"));

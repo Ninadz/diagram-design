@@ -23,6 +23,8 @@ export const ease = {
   out: Easing.bezier(0.16, 1, 0.3, 1),
   in: Easing.bezier(0.7, 0, 0.84, 0),
   linear: Easing.linear,
+  /** A line being drawn: moving from the first frame, slowing into the finish. */
+  pen: Easing.bezier(0.25, 0.4, 0.6, 1),
 };
 
 /** Eased, clamped interpolation between two frames. */

@@ -464,7 +464,7 @@ const TheLine: React.FC = () => {
   const drawn = ramp(beat.t, [cross, cross + 14], [0, 1], ease.out);
   return (
     <>
-      {TOOLS.map((_, i) => <Sfx key={i} name="pop" at={beat.from + beat.at("same") + i * 4} volume={0.9} />)}
+      {TOOLS.map((_, i) => <Sfx key={i} name="pop" at={beat.from + you + 4 + i * 6} volume={0.9} />)}
       <Sfx name="click" at={beat.from + cross} volume={1.6} />
       <Sfx name="whoosh" at={beat.from + pair} volume={1.1} />
       <Stage>
@@ -476,7 +476,7 @@ const TheLine: React.FC = () => {
       </Stage>
       <At x={1478} y={790} opacity={drawn * (1 - apart)}><div style={{ ...headline, fontSize: 66, color: color.muted, whiteSpace: "nowrap" }}>not paid</div></At>
       {TOOLS.map((icon, i) => (
-        <At key={i} x={250 + i * 142} y={300} scale={enter(beat.t, beat.at("same") - 2 + i * 4, "bouncy") * (1 - apart)}><IconTile icon={icon} size={118} filled /></At>
+        <At key={i} x={250 + i * 142} y={300} scale={enter(beat.t, you + 2 + i * 6, "bouncy") * (1 - apart)}><IconTile icon={icon} size={118} filled /></At>
       ))}
       {apart > 0 ? (
         <Stage>

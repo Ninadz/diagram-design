@@ -52,7 +52,8 @@ export const ChapterCard: React.FC<{ scene: SceneId; tone?: Tone }> = ({
   const scene = sceneTiming(id);
   const script = videoScript.scenes.find((s) => s.id === id)!;
   const start = scene.from - 6;
-  const end = scene.audio.from - 5;
+  // Gone by the time the first picture arrives, a few frames before the voice.
+  const end = scene.audio.from - 14;
   const t = frame - start;
   if (frame >= end + 9) return null;
   const out = ramp(frame, [end, end + 9], [0, 1], ease.in);
@@ -101,7 +102,7 @@ export const ChapterTag: React.FC<{ scene: SceneId; tone?: Tone }> = ({
   tone = "machine",
 }) => {
   const frame = useVideoFrame();
-  const start = sceneTiming(id).audio.from - 1;
+  const start = sceneTiming(id).audio.from - 7;
   const script = videoScript.scenes.find((s) => s.id === id)!;
   const land = enter(frame, start, "smooth");
   return (

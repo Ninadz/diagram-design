@@ -1,6 +1,6 @@
 import { AbsoluteFill, useCurrentFrame } from "remotion";
 import { timings, type WordTiming } from "../script/timeline";
-import { allBeats, videoScript, type SceneId } from "../script/videoScript";
+import { allBeats, videoScript } from "../script/videoScript";
 import { color, font } from "../theme";
 import { ease, enter, ramp } from "./motion";
 
@@ -10,11 +10,14 @@ const MAX_CHARACTERS = 34;
 const LEAD = 2;
 const LINGER = 10;
 
-type Chunk = { from: number; to: number; words: (WordTiming & { frame: number })[] };
+type Chunk = { from: number; to: number; accent: string; words: (WordTiming & { frame: number })[] };
 
-/** Scenes where the human is the subject emphasise in amber, the rest in cyan. */
-const EMPHASIS: Partial<Record<SceneId, string>> = {
+/** Amber where the human is the subject, cyan everywhere else. Set by scene or by line. */
+const EMPHASIS: Record<string, string> = {
+  c10: color.human,
+  c11: color.human,
   swap: color.human,
+  d5: color.machine,
   outro: color.human,
 };
 
@@ -67,22 +70,24 @@ const chunkWords = (words: WordTiming[]): WordTiming[][] => {
 
 const captioned = new Set(allBeats.filter((beat) => beat.captions).map((beat) => beat.id));
 
-const sceneChunks = timings.scenes.map((scene) => ({
-  accent: EMPHASIS[scene.id as SceneId] ?? color.machine,
-  chunks: scene.beats
-    .filter((beat) => captioned.has(beat.id))
-    .flatMap((beat) => {
-      const lines = chunkWords(beat.words).map((words) =>
-        words.map((word) => ({ ...word, frame: beat.from + Math.round(word.start * timings.fps) })),
-      );
-      return lines.map((words, i): Chunk => {
-        const next = lines[i + 1]?.[0]?.frame;
-        const spokenEnd = beat.from + Math.round(words.at(-1)!.end * timings.fps) + LINGER;
-        const from = words[0]!.frame - LEAD;
-        return { words, from, to: next ? Math.min(next - LEAD, spokenEnd + 20) : spokenEnd };
-      });
-    }),
-}));
+const sceneChunks = timings.scenes.map((scene) =>
+  scene.beats.flatMap((beat, n) => {
+    if (!captioned.has(beat.id)) return [];
+    const accent = EMPHASIS[beat.id] ?? EMPHASIS[scene.id] ?? color.machine;
+    const lines = chunkWords(beat.words).map((words) =>
+      words.map((word) => ({ ...word, frame: beat.from + Math.round(word.start * timings.fps) })),
+    );
+    // Gone before the next line, which may be big type in the same place.
+    const cleared = (scene.beats[n + 1]?.from ?? Infinity) - LEAD - 1;
+    return lines.map((words, i): Chunk => {
+      const next = lines[i + 1]?.[0]?.frame;
+      const spokenEnd = beat.from + Math.round(words.at(-1)!.end * timings.fps) + LINGER;
+      const from = words[0]!.frame - LEAD;
+      const to = next ? Math.min(next - LEAD, spokenEnd + 20) : Math.min(spokenEnd, cleared);
+      return { words, accent, from, to };
+    });
+  }),
+);
 
 if (sceneChunks.length !== videoScript.scenes.length) {
   throw new Error("timings.json does not match videoScript.ts. Run npm run audio.");
@@ -91,7 +96,7 @@ if (sceneChunks.length !== videoScript.scenes.length) {
 /** Short word-by-word captions, centred, inside the safe area. */
 export const Captions: React.FC = () => {
   const frame = useCurrentFrame();
-  for (const { accent, chunks } of sceneChunks) {
+  for (const chunks of sceneChunks) {
     const chunk = chunks.find((c) => frame >= c.from && frame < c.to);
     if (!chunk) continue;
     const land = enter(frame, chunk.from, "snappy");
@@ -120,7 +125,7 @@ export const Captions: React.FC = () => {
               <span
                 key={i}
                 style={{
-                  color: word.emphasis && said > 0.5 ? accent : color.text,
+                  color: word.emphasis && said > 0.5 ? chunk.accent : color.text,
                   opacity: 0.42 + 0.58 * said,
                   transform: `translateY(${(1 - said) * 3}px)`,
                   display: "inline-block",
