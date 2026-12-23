@@ -637,9 +637,9 @@ const TwoWindows: React.FC = () => {
 };
 
 export const TrapScene: React.FC = () => {
-  const [c1, c2, c3, c4, c5, c6, c7, c8, c10, c11] = [
+  const [c1, c2, c3, c4, c5, c6, c7, c8, c9, c10, c11] = [
     useBeat("c1"), useBeat("c2"), useBeat("c3"), useBeat("c4"), useBeat("c5"), useBeat("c6"),
-    useBeat("c7"), useBeat("c8"), useBeat("c10"), useBeat("c11"),
+    useBeat("c7"), useBeat("c8"), useBeat("c9"), useBeat("c10"), useBeat("c11"),
   ];
   const board = c1.at("The", 2) - 7;
   const windows = c7.at("And") - 6;
@@ -685,7 +685,15 @@ export const TrapScene: React.FC = () => {
         <Shot from="c11" enter="zoom"><TwoWindows /></Shot>
       </CameraRig>
       <ChapterCard scene="trap" tone="neutral" />
-      <ChapterTag scene="trap" tone="neutral" />
+      <ChapterTag
+        scene="trap"
+        tone="neutral"
+        away={[
+          [c3.from + c3.at("run") - 4, c4.from],
+          [c8.from + c8.at("sameness") - 11, c8.from + c8.at("You") - 4],
+          [c9.from + c9.at("every") - 8, c10.from],
+        ]}
+      />
       <SourceTag id="doshiHauser" from={c2.from + 6} to={c3.from + 10} />
       <SourceTag id="kapwingTikTok" from={c4.from + c4.at("Kapwing")} to={c5.from - 6} />
       <SourceTag id="meta" from={c5.from + c5.at("Mark")} to={c6.from - 6} />

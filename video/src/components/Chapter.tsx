@@ -97,11 +97,14 @@ export const ChapterCard: React.FC<{ scene: SceneId; tone?: Tone }> = ({
 };
 
 /** What the chapter card shrinks into: a quiet marker for the rest of the chapter. */
-export const ChapterTag: React.FC<{ scene: SceneId; tone?: Tone }> = ({
+export const ChapterTag: React.FC<{ scene: SceneId; tone?: Tone; away?: [from: number, to: number][] }> = ({
   scene: id,
   tone = "machine",
+  away = [],
 }) => {
   const frame = useVideoFrame();
+  // Steps aside while a picture fills the whole screen, right up to its corner.
+  const aside = Math.max(0, ...away.map(([from, to]) => ramp(frame, [from, from + 8]) - ramp(frame, [to, to + 8])));
   const start = sceneTiming(id).audio.from - 7;
   const script = videoScript.scenes.find((s) => s.id === id)!;
   const land = enter(frame, start, "smooth");
@@ -114,7 +117,7 @@ export const ChapterTag: React.FC<{ scene: SceneId; tone?: Tone }> = ({
         display: "flex",
         alignItems: "center",
         gap: 16,
-        opacity: land * 0.92,
+        opacity: land * 0.92 * (1 - aside),
         transform: `translateX(${(1 - land) * 60}px)`,
         fontFamily: font.mono,
         fontWeight: 600,
