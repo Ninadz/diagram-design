@@ -104,7 +104,8 @@ const Odds: React.FC = () => {
           </div>
         ) : (
           <>
-            <div style={{ ...headline, fontSize: 340, letterSpacing: "-0.06em", color: color.machine }}><Count value={87} progress={light} suffix="%" /></div>
+            {/* Waits dimmed at its final value: a lit "0%" above this label would claim the opposite. */}
+            <div style={{ ...headline, fontSize: 340, letterSpacing: "-0.06em", color: color.machine, opacity: light > 0 ? 1 : 0.18 }}><Count value={87} progress={light || 1} suffix="%" /></div>
             <div style={{ ...headline, fontSize: 60, lineHeight: 1.14, marginTop: 10 }}>say creative AI sped up<br />their growth</div>
             <Label size={30} style={{ marginTop: 26 }}>1 dot = 1 in 100 creators using AI</Label>
           </>

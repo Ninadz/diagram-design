@@ -224,8 +224,8 @@ const FirstFiveHundred: React.FC = () => {
             </div>
           </Phone>
         </At>
-        <At x={1300} y={478} w={640} opacity={ramp(beat.t, [open, open + 8]) * (1 - out)}>
-          <div style={{ ...headline, fontSize: 118 }}>Brand-new.<br />No history.</div>
+        <At x={1370} y={478} w={780} opacity={ramp(beat.t, [open, open + 8]) * (1 - out)}>
+          <div style={{ ...headline, fontSize: 118, whiteSpace: "nowrap" }}>Brand-new.<br />No history.</div>
           <div style={{ ...headline, fontSize: 60, color: color.machine, marginTop: 30, opacity: ramp(beat.t, [beat.at("account") - 6, beat.at("account") + 3]) }}>What does it get shown?</div>
         </At>
       </>
