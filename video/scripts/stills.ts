@@ -14,8 +14,8 @@ import { bundle } from "@remotion/bundler";
 import { openBrowser, renderStill, selectComposition } from "@remotion/renderer";
 import { ffmpeg } from "../src/audio/generators/ffmpeg.ts";
 import timings from "../src/script/timings.json" with { type: "json" };
+import { loadEnv, root } from "./env.ts";
 
-const root = path.resolve(import.meta.dirname, "..");
 const WORKERS = 4;
 const PER_SHEET = 12;
 
@@ -65,10 +65,12 @@ const main = async () => {
   await rm(out, { recursive: true, force: true });
   await mkdir(out, { recursive: true });
 
-  const browserExecutable = process.env.REMOTION_CHROME ?? null;
+  loadEnv();
+  const browserExecutable = process.env.REMOTION_CHROME || null;
+  const chromiumOptions = process.platform === "linux" ? { gl: "angle-egl" as const } : {};
   const [serveUrl, puppeteerInstance] = await Promise.all([
     bundle({ entryPoint: path.join(root, "src/index.ts"), symlinkPublicDir: true }),
-    openBrowser("chrome", { browserExecutable, chromiumOptions: { gl: "angle-egl" } }),
+    openBrowser("chrome", { browserExecutable, chromiumOptions }),
   ]);
   const inputProps = { showSafeArea: Boolean(values.safe) };
   const shared = { serveUrl, puppeteerInstance, browserExecutable, inputProps };

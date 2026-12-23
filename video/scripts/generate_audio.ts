@@ -33,8 +33,8 @@ import { VOICE_LUFS } from "../src/audio/manifest.ts";
 import { parseMarkup, toSpoken } from "../src/script/markup.ts";
 import type { Timings } from "../src/script/timeline.ts";
 import { videoScript, type SceneScript } from "../src/script/videoScript.ts";
+import { loadEnv, root } from "./env.ts";
 
-const root = path.resolve(import.meta.dirname, "..");
 const publicDir = path.join(root, "public");
 const timingsFile = path.join(root, "src/script/timings.json");
 const generatedMusic = "audio/music/generated-bed.mp3";
@@ -296,8 +296,7 @@ const main = async () => {
   const { values } = parseArgs({
     options: { provider: { type: "string" }, only: { type: "string" } },
   });
-  const envFile = path.join(root, ".env");
-  if (existsSync(envFile)) process.loadEnvFile(envFile);
+  loadEnv();
 
   const steps = new Set((values.only ?? "vo,sfx,music").split(","));
   console.log(await assertFfmpeg());

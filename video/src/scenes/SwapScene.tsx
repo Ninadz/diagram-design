@@ -394,7 +394,7 @@ const Peak: React.FC = () => {
         {beat.t < second ? (
           <Spoken beat="d7" words={[0, 5]} size={108} />
         ) : (
-          <Spoken beat="d7" words={[5, 13]} size={92} tone="human" />
+          <Spoken beat="d7" words={[5, 13]} size={88} tone="human" />
         )}
       </At>
     </>

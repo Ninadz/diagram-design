@@ -34,7 +34,7 @@
     "typecheck": "tsc --noEmit",
     "check": "tsx scripts/check.ts",
     "stills": "tsx scripts/stills.ts",
-    "preview": "tsx scripts/preview.ts",
+    "preview": "remotion render Video out/preview.mp4 --frames=0-149 --scale=0.5 --codec=h264 --crf=20",
     "render": "remotion render Video out/video.mp4 --codec=h264 --crf=18",
     "normalize": "tsx scripts/normalize.ts"
   }

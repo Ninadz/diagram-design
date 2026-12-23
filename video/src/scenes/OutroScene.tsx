@@ -11,6 +11,7 @@ import { between, clamp01, ease, enter, flash, lerp, ramp, times } from "../comp
 import { Sfx } from "../components/Sfx";
 import { Shot } from "../components/Shot";
 import { At, Stage } from "../components/ui";
+import { endScreenCues } from "../script/timeline";
 import { color, font, WIDTH } from "../theme";
 import { Stock } from "./TrapScene";
 
@@ -166,12 +167,7 @@ export const OutroScene: React.FC = () => {
         <Shot from="e2" enter="up"><LastStreet /></Shot>
       </CameraRig>
       <AbsoluteFill style={{ background: `linear-gradient(180deg, ${color.bgDeep}B0, transparent 48%)`, opacity: ramp(e2.t, [0, 40]) }} />
-      <EndScreen
-        subscribeAt={e2.from + e2.at("subscribe") - 14}
-        nextAt={e2.from + e2.at("next") - 4}
-        recommendedAt={e2.from + e2.at("video") + 6}
-        pulseAt={e2.from + e2.at("right") - 1}
-      />
+      <EndScreen {...endScreenCues()} />
     </>
   );
 };

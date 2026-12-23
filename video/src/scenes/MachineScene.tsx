@@ -13,7 +13,7 @@ import {
 } from "lucide-react";
 import { AbsoluteFill } from "remotion";
 import { Baker, Loaf } from "../components/art/Baker";
-import { Bust, Figure, shadeOf } from "../components/art/Figure";
+import { Bust, crowd, Figure, shadeOf, Stampede } from "../components/art/Figure";
 import { BELT_END, CHUTE, Conveyor, Machine, MOUTH, onMachine } from "../components/art/Machine";
 import { MiniPost, Ticket } from "../components/art/Post";
 import { WindowFrame } from "../components/art/WindowFrame";
@@ -292,10 +292,10 @@ const FanOut: React.FC = () => {
         </Pop>
       ))}
       <Pop beat={beat} at={inward} x={VIDEO.x} y={782} sfx="impact" volume={0.45} feel="slam">
-        <div style={{ ...headline, fontSize: 98, color: color.human, whiteSpace: "nowrap" }}>1 idea in</div>
+        <div style={{ ...headline, fontSize: 98, color: color.human, whiteSpace: "nowrap", wordSpacing: "0.1em" }}>1 idea in</div>
       </Pop>
       <Pop beat={beat} at={outward} x={1310} y={782} sfx="impact" volume={0.6} feel="slam">
-        <div style={{ ...headline, fontSize: 98, color: color.machine, whiteSpace: "nowrap" }}>10 posts out</div>
+        <div style={{ ...headline, fontSize: 98, color: color.machine, whiteSpace: "nowrap", wordSpacing: "0.06em" }}>10 posts out</div>
       </Pop>
     </>
   );
@@ -473,6 +473,47 @@ const Attempts: React.FC = () => {
 
 const lessons = scatteredOrder(100, "works");
 
+const MONTH = { x: 880, y: 232, pitch: 124, row: 146, w: 116, h: 138 };
+const POST_DAY = 2;
+/** Where the ticket for each week's post ends up. */
+const ticketX = (week: number) => 238 + week * 86;
+
+/** b8, first half: one post a week, for a month. */
+const Month: React.FC<{ t: number; four: number; run: number }> = ({ t, four, run }) => {
+  const gone = ramp(t, [run - 4, run + 8]);
+  return (
+    <g opacity={1 - gone}>
+      {["M", "T", "W", "T", "F", "S", "S"].map((day, i) => (
+        <text key={i} x={MONTH.x + i * MONTH.pitch + MONTH.w / 2} y={MONTH.y - 26} textAnchor="middle" fontFamily={font.mono} fontWeight={650} fontSize={34} fill={color.muted}>{day}</text>
+      ))}
+      {times(28, (i) => {
+        const [week, day] = [Math.floor(i / 7), i % 7];
+        const x = MONTH.x + day * MONTH.pitch;
+        const y = MONTH.y + week * MONTH.row;
+        const posted = day === POST_DAY && t >= 3 + week * 5;
+        const pop = enter(t, -10 + i * 0.35, "snappy");
+        return (
+          <g key={i} transform={`translate(${x + MONTH.w / 2},${y + MONTH.h / 2}) scale(${pop})`}>
+            <rect x={-MONTH.w / 2} y={-MONTH.h / 2} width={MONTH.w} height={MONTH.h} rx={12} fill={posted ? color.humanDeep : color.panel} stroke={posted ? color.human : color.line} strokeWidth={posted ? 5 : 3} />
+            {posted ? null : <text y={12} textAnchor="middle" fontFamily={font.mono} fontWeight={600} fontSize={36} fill={color.faint}>{i + 1}</text>}
+          </g>
+        );
+      })}
+      {times(4, (week) => {
+        const land = enter(t, 3 + week * 5, "bouncy");
+        const fly = ramp(t, [four - 9 + week * 5, four + 4 + week * 5], [0, 1], ease.inOut);
+        if (t < 3 + week * 5 || fly >= 1) return null;
+        const home = { x: MONTH.x + POST_DAY * MONTH.pitch + MONTH.w / 2, y: MONTH.y + week * MONTH.row + MONTH.h / 2 };
+        return (
+          <g key={week} transform={`translate(${lerp(home.x, ticketX(week), fly)},${lerp(home.y, 474, fly) - Math.sin(fly * Math.PI) * 70}) scale(${land * lerp(1, 0.55, fly)})`}>
+            <MiniPost x={0} y={0} w={86} h={112} tone="human" />
+          </g>
+        );
+      })}
+    </g>
+  );
+};
+
 /** b8: four auditions against a hundred, drawn to true count. */
 const Tickets: React.FC = () => {
   const beat = useBeat("b8");
@@ -482,11 +523,12 @@ const Tickets: React.FC = () => {
   const learn = beat.at("teaches");
   return (
     <>
-      {times(4, (i) => <Sfx key={i} name="pop" at={beat.from + four + i * 5} volume={1.2} />)}
+      {times(4, (i) => <Sfx key={i} name="click" at={beat.from + 3 + i * 5} volume={1} />)}
+      {times(4, (i) => <Sfx key={i} name="pop" at={beat.from + four + 3 + i * 5} volume={1.2} />)}
       {times(7, (i) => <Sfx key={i} name="click" at={beat.from + run + 4 + i * 8} volume={0.7} />)}
       <Sfx name="impact" at={beat.from + beat.at("100")} volume={0.6} />
       <Sfx name="chime" at={beat.from + beat.at("works") - 6} volume={0.8} />
-      <At x={450} y={302} w={540}>
+      <At x={466} y={302} w={540}>
         <Label size={34}>Posting once a week</Label>
         <div style={{ ...headline, fontSize: 216, letterSpacing: "-0.05em", color: color.human, opacity: ramp(beat.t, [four, four + 6]) }}>4</div>
       </At>
@@ -495,7 +537,8 @@ const Tickets: React.FC = () => {
         <div style={{ ...headline, fontSize: 216, letterSpacing: "-0.05em", color: color.machine }}><Count value={100} progress={hundred} /></div>
       </At>
       <Stage>
-        {times(4, (i) => <Ticket key={i} x={222 + i * 86} y={474} w={76} h={34} tone="human" scale={enter(beat.t, four + i * 5, "bouncy")} />)}
+        <Month t={beat.t} four={four} run={run} />
+        {times(4, (i) => <Ticket key={i} x={ticketX(i)} y={474} w={76} h={34} tone="human" scale={enter(beat.t, four + 2 + i * 5, "bouncy")} />)}
         {times(100, (i) => {
           const wave = clamp01((beat.t - learn - lessons[i]! * 0.16) / 6);
           const works = lessons[i]! < 9 ? enter(beat.t, beat.at("works") - 8 + lessons[i]! * 1.5, "bouncy") : 0;
@@ -504,7 +547,7 @@ const Tickets: React.FC = () => {
           );
         })}
       </Stage>
-      <At x={450} y={658} w={540} opacity={ramp(beat.t, [beat.at("auditions") - 4, beat.at("auditions") + 6])}>
+      <At x={466} y={658} w={540} opacity={ramp(beat.t, [beat.at("auditions") - 4, beat.at("auditions") + 6])}>
         <div style={{ ...headline, fontSize: 60, lineHeight: 1.12 }}>auditions<br />a month</div>
         <div style={{ fontFamily: font.sans, fontWeight: 550, fontSize: 31, lineHeight: 1.35, color: color.muted, marginTop: 26, opacity: ramp(beat.t, [beat.at("100"), beat.at("100") + 12]) }}>
           Example: 10 ideas,<br />10 posts from each
@@ -558,6 +601,8 @@ const CUTS = [
   { slices: 256, each: "5.6 min" },
 ] as const;
 
+const passersBy = crowd(24, "fixed day");
+
 /** b10: the day stays the same length however many pieces it is cut into. */
 const FixedDay: React.FC = () => {
   const beat = useBeat("b10");
@@ -565,7 +610,9 @@ const FixedDay: React.FC = () => {
   const stage = cues.filter((at) => beat.t >= at).length;
   const cut = CUTS[stage]!;
   const latest = stage > 0 ? cues[stage - 1]! : 0;
-  const bar = { x: 210, y: 344, w: 1500, h: 196 };
+  // The street with people on it first. It moves up once there are numbers to show.
+  const up = enter(beat.t, cues[0]! - 12, "smooth");
+  const bar = { x: 210, y: lerp(590, 344, up), w: 1500, h: 196 };
   // Something pulls at the ends, and the day snaps back to the length it was.
   const pull = ramp(beat.t, [beat.at("get") - 8, beat.at("longer") + 4], [0, 1], ease.inOut);
   const snap = beat.at("longer") + 4;
@@ -584,6 +631,7 @@ const FixedDay: React.FC = () => {
       <Sfx name="impact" at={beat.from + beat.at("doesn't")} volume={0.45} />
       <Sfx name="pop" at={beat.from + less} volume={1.5} />
       <Stage>
+        <clipPath id="street-ends"><rect x={bar.x} y={0} width={bar.w} height={1080} /></clipPath>
         <g transform={`translate(960,0) scale(${1 + stretch},1) translate(-960,0)`}>
           {times(cut.slices, (i) => {
             const pop = clamp01((beat.t - latest) / 8);
@@ -604,13 +652,19 @@ const FixedDay: React.FC = () => {
             ? times(24, (i) => (
                 <g key={i} opacity={i < hours ? 1 : 0}>
                   <path d={`M${bar.x + (i + 1) * (bar.w / 24)} ${bar.y}V${bar.y + bar.h}`} stroke={color.bg} strokeWidth={i === 23 ? 0 : 3} opacity={0.45} />
-                  <text x={bar.x + (i + 0.5) * (bar.w / 24)} y={bar.y + bar.h / 2 + 11} textAnchor="middle" fontFamily={font.mono} fontWeight={700} fontSize={30} fill={color.bg}>{i + 1}</text>
+                  <text x={bar.x + (i + 0.5) * (bar.w / 24)} y={bar.y + bar.h - 42} textAnchor="middle" fontFamily={font.mono} fontWeight={700} fontSize={32} fill={color.bg}>{i + 1}</text>
                 </g>
               ))
             : null}
-          <g stroke={fixed > 0.05 ? color.text : color.muted} strokeWidth={5 + fixed * 5}>
-            <path d={`M${bar.x + 3} 286V322M${bar.x + bar.w - 3} 286V322M${bar.x + 3} 304H${bar.x + bar.w - 3}`} />
-          </g>
+          {up < 1 ? (
+            <g clipPath="url(#street-ends)" opacity={1 - clamp01(up * 1.6)}>
+              <Stampede people={passersBy} travel={beat.t * 5.5} phase={beat.t * 0.24} pose="walk" ground={[bar.y + 10, bar.y + 74]} height={[190, 262]} />
+            </g>
+          ) : null}
+          {/* The ruler sits under the street, and above the bar once it has moved up. */}
+          {[{ y: bar.y + bar.h + 34, opacity: 1 - clamp01(up * 3) }, { y: bar.y - 40, opacity: clamp01(up * 3 - 2) }].map(({ y, opacity }, i) => (
+            <path key={i} d={`M${bar.x + 3} ${y - 18}V${y + 18}M${bar.x + bar.w - 3} ${y - 18}V${y + 18}M${bar.x + 3} ${y}H${bar.x + bar.w - 3}`} stroke={fixed > 0.05 ? color.text : color.muted} strokeWidth={5 + fixed * 5} opacity={opacity} />
+          ))}
         </g>
       </Stage>
       <At x={960} y={222} scale={1 + 0.12 * fixed}>
@@ -626,7 +680,7 @@ const FixedDay: React.FC = () => {
           </At>
           <At x={1330} y={712} scale={1 + 0.08 * lift}>
             <div style={{ textAlign: "center", whiteSpace: "nowrap" }}>
-              <div style={{ ...headline, fontSize: 176, letterSpacing: "-0.05em", color: lift > 0.3 ? color.text : color.machine, transform: `scale(${1 - 0.1 * flash(beat.t, latest, 10)})` }}>{cut.each}</div>
+              <div style={{ ...headline, fontSize: 176, letterSpacing: "-0.05em", wordSpacing: "0.07em", color: lift > 0.3 ? color.text : color.machine, transform: `scale(${1 - 0.1 * flash(beat.t, latest, 10)})` }}>{cut.each}</div>
               <div style={{ ...headline, fontSize: 50, color: color.muted, marginTop: 6 }}>for each one</div>
             </div>
           </At>

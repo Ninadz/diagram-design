@@ -86,3 +86,15 @@ export const wordFrame = (beat: BeatTiming, word: string, occurrence = 1): numbe
   }
   return Math.round(hit.start * timings.fps);
 };
+
+/** When each end-screen element arrives, as absolute frames. */
+export const endScreenCues = () => {
+  const beat = beatTiming("e2");
+  const at = (word: string) => beat.from + wordFrame(beat, word);
+  return {
+    subscribeAt: at("subscribe") - 14,
+    nextAt: at("next") - 4,
+    recommendedAt: at("video") + 6,
+    pulseAt: at("right") - 1,
+  };
+};

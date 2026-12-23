@@ -544,8 +544,8 @@ export const StreetScene: React.FC = () => {
         moves={[
           { at: a2.from + 20, zoom: 1.09, y: 525, over: 170 },
           { at: a3.from - 6, zoom: 1, x: 960, y: 540, feel: "punch" },
-          { at: a3.from + split + 20, zoom: 1.05, over: 120 },
-          { at: a4.from - 6, zoom: 1, feel: "punch" },
+          { at: a3.from + split + 20, zoom: 1.05, x: 1014, over: 120 },
+          { at: a4.from - 6, zoom: 1, x: 960, feel: "punch" },
           { at: a4.from + a4.at("locks"), zoom: 1.06, feel: "punch" },
           { at: a5.from - 6, zoom: 1, y: 540, feel: "punch" },
           { at: a5.from + a5.at("No"), zoom: 1.08, y: 500, over: 60 },
